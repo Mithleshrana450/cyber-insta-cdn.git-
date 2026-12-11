@@ -1,0 +1,71 @@
+{
+  "morning_news": null,
+  "afternoon_tech": {
+    "topic_id": "2026-12-11-linux-ss-tcpdump-triage",
+    "date": "2026-12-11",
+    "slot": "afternoon_tech",
+    "domain": "Linux & Kali Linux",
+    "content_format": "Linux and Kali Linux tips",
+    "hook": "Stop using deprecated netstat. Master ss + tcpdump in 60 seconds for faster incident triage.",
+    "paragraphs": [
+      "During a live Linux intrusion, speed matters. `ss` reads kernel socket state directly via netlink, making it orders of magnitude faster than legacy `netstat` on busy servers.",
+      "Pair `ss` socket visibility with targeted `tcpdump` filters to verify suspicious outbound C2 beacons without drowning your terminal in noisy SSH traffic.",
+      "Bookmark this 3-command workflow for your next blue-team triage or CTF box."
+    ],
+    "hashtags": [
+      "#CyberSecurity",
+      "#LinuxSecurity",
+      "#KaliLinux",
+      "#InfoSec",
+      "#DFIR",
+      "#BlueTeam",
+      "#NetworkSecurity",
+      "#SysAdmin",
+      "#EthicalHacking",
+      "#ThreatHunting",
+      "#SecurityTools"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-11-soc-tier1-to-tier2-roadmap",
+    "date": "2026-12-11",
+    "slot": "evening_career",
+    "domain": "Career Guidance in Cybersecurity",
+    "content_format": "Career and learning roadmaps",
+    "hook": "Stuck on Tier 1 SOC alert fatigue? Here is the exact 4-step skill bridge to Tier 2 DFIR.",
+    "paragraphs": [
+      "Tier 1 analysts triage alerts against playbooks; Tier 2 analysts prove root cause, scope lateral movement, and write the detections Tier 1 uses tomorrow.",
+      "To level up, stop collecting generic theory and build repeatable muscle memory in KQL/SPL query writing, Windows Event IDs, and endpoint process-tree forensics.",
+      "Save this roadmap and pick one skill block to master over the next 30 days."
+    ],
+    "hashtags": [
+      "#CyberSecurity",
+      "#CyberCareer",
+      "#SOCAnalyst",
+      "#InfoSec",
+      "#InfoSecJobs",
+      "#DFIR",
+      "#BlueTeam",
+      "#ThreatHunting",
+      "#CyberAwareness",
+      "#SecurityOperations",
+      "#EthicalHacking"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
+}

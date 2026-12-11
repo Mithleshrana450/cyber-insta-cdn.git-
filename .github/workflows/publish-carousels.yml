@@ -1,0 +1,74 @@
+name: Publish Instagram Carousels
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Carousel slot to publish
+        required: true
+        type: choice
+        options:
+          - morning_news
+          - afternoon_tech
+          - evening_career
+  schedule:
+    # 10:00 AM IST (UTC+5:30)
+    - cron: "30 4 * * *"
+    # 2:00 PM IST (UTC+5:30)
+    - cron: "30 8 * * *"
+    # 6:30 PM IST (UTC+5:30)
+    - cron: "0 13 * * *"
+
+concurrency:
+  group: publish-carousels-state
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Resolve slot
+        id: resolve
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            SLOT="${{ github.event.inputs.slot }}"
+          else
+            case "${{ github.event.schedule }}" in
+              "30 4 * * *")
+                SLOT="morning_news"
+                ;;
+              "30 8 * * *")
+                SLOT="afternoon_tech"
+                ;;
+              "0 13 * * *")
+                SLOT="evening_career"
+                ;;
+              *)
+                echo "Unknown schedule cron: ${{ github.event.schedule }}" >&2
+                exit 1
+                ;;
+            esac
+          fi
+          echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
+          echo "Resolved slot: $SLOT"
+
+      - name: Publish carousel slot
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python scripts/publish_carousel.py --slot "${{ steps.resolve.outputs.slot }}"
