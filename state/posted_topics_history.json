@@ -6,5 +6,13 @@
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Cybersecurity news and threat alerts",
     "media_id": "17875895343646470"
+  },
+  {
+    "topic_id": "2026-12-11-linux-ss-tcpdump-triage",
+    "date": "2026-12-11",
+    "slot": "afternoon_tech",
+    "media_id": "18081910010722811",
+    "domain": "Linux & Kali Linux",
+    "content_format": "Linux and Kali Linux tips"
   }
 ]
