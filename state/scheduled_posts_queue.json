@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-13-iis2bleed-cve-2026-145705",
+    "date": "2026-12-13",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "IIS2Bleed (CVE-2026-145705) lets unauthenticated requests leak ASP.NET machine keys from Windows memory.",
+    "paragraphs": [
+      "Disclosed in the December 2026 Patch Tuesday cycle, IIS2Bleed (CVE-2026-145705) is an out-of-bounds read vulnerability inside the Windows HTTP.sys kernel-mode driver affecting Microsoft IIS servers.",
+      "Using malformed HTTP/2 or HTTP/3 byte-range requests, attackers can read adjacent memory\u2014potentially exposing web.config ASP.NET machineKey secrets used to forge malicious ViewState payloads for remote code execution.",
+      "Apply Microsoft's December 2026 Windows updates immediately, rotate exposed ASP.NET machine keys after patching, and inspect IIS worker process telemetry for suspicious activity."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CVE2026145705",
+      "#IIS2Bleed",
+      "#InfoSec",
+      "#PatchTuesday",
+      "#BlueTeam",
+      "#WindowsSecurity",
+      "#ThreatIntelligence",
+      "#VulnerabilityManagement",
+      "#SOC",
+      "#CyberAwareness"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-13-nmap-lab-triage-flags",
+    "date": "2026-12-13",
+    "slot": "afternoon_tech",
+    "domain": "Security Tools and Techniques",
+    "content_format": "Security tool introductions",
+    "hook": "Stop running noisy default Nmap scans. These 3 flags map authorized lab targets cleanly.",
+    "paragraphs": [
+      "Most beginners run a bare Nmap scan that checks only the top 1,000 TCP ports and misses hidden services running on high ports inside lab environments.",
+      "Combining `-p-` full-port discovery with `-sC -sV` service fingerprinting and `-oA` structured logging gives you repeatable visibility without re-scanning the same host twice.",
+      "Practice these flags strictly inside your own home lab VMs or authorized CTF targets, and always document open ports before moving to manual verification."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#Nmap",
+      "#EthicalHacking",
+      "#PenetrationTesting",
+      "#KaliLinux",
+      "#LinuxSecurity",
+      "#NetworkSecurity",
+      "#SecurityTools",
+      "#InfoSec",
+      "#BlueTeam",
+      "#HomeLab"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-13-phishing-url-quiz",
+    "date": "2026-12-13",
+    "slot": "evening_career",
+    "domain": "Phishing Attacks & Prevention",
+    "content_format": "Cybersecurity quizzes and challenges",
+    "hook": "Quick security test: Who actually owns login.live.com.verify-auth.co/signin?",
+    "paragraphs": [
+      "Modern phishing kits rarely rely on obvious typos anymore. Instead, they abuse deceptive subdomains and Punycode lookalike domains so a quick glance on mobile looks completely legitimate.",
+      "In `https://login.live.com.verify-auth.co/signin`, everything before `verify-auth.co` is just a subdomain controlled by the attacker\u2014meaning your credentials go straight to `verify-auth.co`.",
+      "Build a zero-trust login habit: read domains from right to left before the first slash, navigate via saved bookmarks, and protect every account with FIDO2 passkeys or hardware security keys."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#Phishing",
+      "#CyberAwareness",
+      "#OnlineSafety",
+      "#SocialEngineering",
+      "#InfoSec",
+      "#DataPrivacy",
+      "#Authentication",
+      "#BlueTeam",
+      "#SecurityAwareness"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
