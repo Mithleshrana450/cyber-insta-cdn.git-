@@ -7,20 +7,18 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: Carousel slot to publish
-        required: true
+        description: Carousel slot to publish (auto publishes any overdue queued IST slots)
+        required: false
+        default: auto
         type: choice
         options:
+          - auto
           - morning_news
           - afternoon_tech
           - evening_career
   schedule:
-    # 10:00 AM IST (UTC+5:30)
-    - cron: "30 4 * * *"
-    # 2:00 PM IST (UTC+5:30)
-    - cron: "30 8 * * *"
-    # 6:30 PM IST (UTC+5:30)
-    - cron: "0 13 * * *"
+    # Run every 15 minutes to reliably catch 10:00 AM, 2:00 PM, and 6:30 PM IST windows
+    - cron: "*/15 * * * *"
 
 concurrency:
   group: publish-carousels-state
@@ -45,24 +43,10 @@ jobs:
         id: resolve
         shell: bash
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ github.event.inputs.slot }}" ]; then
             SLOT="${{ github.event.inputs.slot }}"
           else
-            case "${{ github.event.schedule }}" in
-              "30 4 * * *")
-                SLOT="morning_news"
-                ;;
-              "30 8 * * *")
-                SLOT="afternoon_tech"
-                ;;
-              "0 13 * * *")
-                SLOT="evening_career"
-                ;;
-              *)
-                echo "Unknown schedule cron: ${{ github.event.schedule }}" >&2
-                exit 1
-                ;;
-            esac
+            SLOT="auto"
           fi
           echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
           echo "Resolved slot: $SLOT"

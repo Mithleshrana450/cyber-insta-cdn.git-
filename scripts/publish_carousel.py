@@ -1,4 +1,5 @@
 import argparse
+from datetime import datetime, timedelta, timezone
 import json
 import os
 import subprocess
@@ -9,6 +10,13 @@ import urllib.parse
 import urllib.request
 
 VALID_SLOTS = ("morning_news", "afternoon_tech", "evening_career")
+SLOT_WINDOWS_IST = {
+    "morning_news": (10, 0),
+    "afternoon_tech": (14, 0),
+    "evening_career": (18, 30),
+}
+IST = timezone(timedelta(hours=5, minutes=30))
+
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE_PATH = os.path.join(REPO_ROOT, "state", "scheduled_posts_queue.json")
 HISTORY_PATH = os.path.join(REPO_ROOT, "state", "posted_topics_history.json")
@@ -108,22 +116,54 @@ def git_commit_and_push_state(slot: str, topic_id: str | None) -> None:
     print(f"[git] Pushed state update: {msg}")
 
 
-def publish_slot(slot: str, git_push: bool = True) -> dict:
-    if slot not in VALID_SLOTS:
-        raise ValueError(f"Invalid slot '{slot}'. Expected one of {VALID_SLOTS}")
-
+def load_queue() -> dict:
     if not os.path.exists(QUEUE_PATH):
         raise FileNotFoundError(f"Queue state file not found: {QUEUE_PATH}")
-
     with open(QUEUE_PATH, "r", encoding="utf-8") as f:
         queue = json.load(f)
     if not isinstance(queue, dict):
         raise ValueError("state/scheduled_posts_queue.json must be a JSON object keyed by slot")
+    return queue
 
+
+def is_slot_due(slot: str, payload: dict | None, now_ist: datetime) -> bool:
+    if not isinstance(payload, dict):
+        return False
+    if payload.get("status") != "queued":
+        return False
+    today_str = now_ist.strftime("%Y-%m-%d")
+    post_date = str(payload.get("date") or "").strip()
+    if post_date and post_date > today_str:
+        return False
+    if post_date and post_date < today_str:
+        return True
+    return (now_ist.hour, now_ist.minute) >= SLOT_WINDOWS_IST[slot]
+
+
+def publish_slot(slot: str, git_push: bool = True, dry_run: bool = False) -> dict:
+    if slot not in VALID_SLOTS:
+        raise ValueError(f"Invalid slot '{slot}'. Expected one of {VALID_SLOTS}")
+
+    queue = load_queue()
     payload = queue.get(slot)
-    if not payload:
+    if not isinstance(payload, dict) or payload.get("status") not in (None, "queued"):
         print(f"[skip] No queued carousel for slot '{slot}'.")
         return {"status": "skipped", "slot": slot}
+
+    caption = format_caption(payload)
+    slide_urls = payload.get("slide_urls") or []
+    if len(slide_urls) < 2 or len(slide_urls) > 10:
+        raise ValueError(f"Carousel requires 2-10 slides, got {len(slide_urls)}")
+
+    if dry_run:
+        return {
+            "status": "dry_run_due",
+            "slot": slot,
+            "topic_id": payload.get("topic_id"),
+            "date": payload.get("date"),
+            "slides": len(slide_urls),
+            "caption_len": len(caption),
+        }
 
     ig_user_id = os.environ.get("IG_USER_ID", "").strip()
     access_token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
@@ -132,11 +172,6 @@ def publish_slot(slot: str, git_push: bool = True) -> dict:
 
     graph_base = select_graph_base(access_token)
     print(f"[publish] Slot={slot} GraphBase={graph_base}")
-
-    caption = format_caption(payload)
-    slide_urls = payload.get("slide_urls") or []
-    if len(slide_urls) < 2 or len(slide_urls) > 10:
-        raise ValueError(f"Carousel requires 2-10 slides, got {len(slide_urls)}")
 
     child_ids = []
     for idx, img_url in enumerate(slide_urls, start=1):
@@ -221,13 +256,37 @@ def publish_slot(slot: str, git_push: bool = True) -> dict:
     }
 
 
+def publish_auto(git_push: bool = True, dry_run: bool = False) -> list[dict]:
+    now_ist = datetime.now(IST)
+    queue = load_queue()
+    due_slots = [s for s in VALID_SLOTS if is_slot_due(s, queue.get(s), now_ist)]
+    if not due_slots:
+        print(f"[auto] No due queued slots at {now_ist.strftime('%Y-%m-%d %H:%M:%S %Z')}.")
+        return []
+
+    print(f"[auto] Due slots at {now_ist.strftime('%Y-%m-%d %H:%M IST')}: {due_slots}")
+    results = []
+    for slot in due_slots:
+        results.append(publish_slot(slot, git_push=git_push, dry_run=dry_run))
+    return results
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Publish queued Instagram carousel via Meta Graph API (stdlib only).")
-    parser.add_argument("--slot", required=True, choices=VALID_SLOTS, help="Daily slot to publish")
+    parser.add_argument(
+        "--slot",
+        default="auto",
+        choices=("auto", *VALID_SLOTS),
+        help="Daily slot to publish, or 'auto' to publish all due queued slots for current IST time",
+    )
     parser.add_argument("--no-git-push", action="store_true", help="Do not commit/push updated state files")
+    parser.add_argument("--dry-run", action="store_true", help="Validate due slots and captions without publishing")
     args = parser.parse_args()
 
-    result = publish_slot(args.slot, git_push=not args.no_git_push)
+    if args.slot == "auto":
+        result = publish_auto(git_push=not args.no_git_push, dry_run=args.dry_run)
+    else:
+        result = publish_slot(args.slot, git_push=not args.no_git_push, dry_run=args.dry_run)
     print(json.dumps(result, indent=2))
 
 
