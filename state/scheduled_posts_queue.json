@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-12-contracon-fortigate-238-exposed",
-    "date": "2026-12-12",
-    "slot": "morning_news",
-    "domain": "Cyber Threat Intelligence",
-    "content_format": "Real-world attack case studies",
-    "hook": "A leaked ransomware staging server just exposed 238 compromised FortiGate firewalls across 27 countries.",
-    "paragraphs": [
-      "SOCRadar researchers uncovered an exposed staging server operated by a Contracon ransomware affiliate in December 2026, revealing active compromises across 238 Fortinet FortiGate firewalls in 27 countries.",
-      "Investigators found attackers abused authentication bypass flaw CVE-2024-55591 to create rogue 'forticloud-sync' admin accounts and FortiOS automation stitches that survived password resets.",
-      "Defenders should immediately audit local firewall admins, review FortiOS automation stitches, patch exposed edge appliances, and restrict management interfaces off the public internet."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#ThreatIntelligence",
-      "#Ransomware",
-      "#Fortinet",
-      "#NetworkSecurity",
-      "#InfoSec",
-      "#BlueTeam",
-      "#DFIR",
-      "#CyberAwareness",
-      "#VulnerabilityManagement",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-12-ethical-hacking-myths-vs-reality",

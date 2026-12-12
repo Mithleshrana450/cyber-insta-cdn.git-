@@ -30,5 +30,13 @@
     "media_id": "17955698133052872",
     "domain": "OWASP Top 10",
     "content_format": "Beginner-friendly technical explainers"
+  },
+  {
+    "topic_id": "2026-12-12-contracon-fortigate-238-exposed",
+    "date": "2026-12-12",
+    "slot": "morning_news",
+    "media_id": "17979795330152649",
+    "domain": "Cyber Threat Intelligence",
+    "content_format": "Real-world attack case studies"
   }
 ]
