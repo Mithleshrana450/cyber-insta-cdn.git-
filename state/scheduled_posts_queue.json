@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-12-ethical-hacking-myths-vs-reality",
-    "date": "2026-12-12",
-    "slot": "evening_career",
-    "domain": "Ethical Hacking & Penetration Testing",
-    "content_format": "Common hacking myths vs reality",
-    "hook": "Hollywood made hacking look like fast green terminals. Real ethical hacking looks completely different.",
-    "paragraphs": [
-      "Most beginners think memorizing dozens of Kali Linux tools makes them ready for penetration testing. In reality, deep understanding of TCP/IP, HTTP, and Linux internals matters far more.",
-      "Professional security researchers spend most of their time reading documentation, mapping attack surfaces methodically, and writing clear remediation reports inside strict legal scope.",
-      "Focus on fundamentals first, practice exclusively in authorized environments like home labs or legal CTF platforms, and document everything you learn."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#EthicalHacking",
-      "#PenetrationTesting",
-      "#InfoSec",
-      "#CyberAwareness",
-      "#KaliLinux",
-      "#BugBounty",
-      "#CyberCareer",
-      "#SecurityResearch",
-      "#OnlineSafety"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }

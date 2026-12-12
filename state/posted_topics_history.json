@@ -38,5 +38,13 @@
     "media_id": "17979795330152649",
     "domain": "Cyber Threat Intelligence",
     "content_format": "Real-world attack case studies"
+  },
+  {
+    "topic_id": "2026-12-12-ethical-hacking-myths-vs-reality",
+    "date": "2026-12-12",
+    "slot": "evening_career",
+    "media_id": "18357080521265003",
+    "domain": "Ethical Hacking & Penetration Testing",
+    "content_format": "Common hacking myths vs reality"
   }
 ]
