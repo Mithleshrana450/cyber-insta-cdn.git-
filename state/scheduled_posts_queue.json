@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-11-soc-tier1-to-tier2-roadmap",
-    "date": "2026-12-11",
-    "slot": "evening_career",
-    "domain": "Career Guidance in Cybersecurity",
-    "content_format": "Career and learning roadmaps",
-    "hook": "Stuck on Tier 1 SOC alert fatigue? Here is the exact 4-step skill bridge to Tier 2 DFIR.",
-    "paragraphs": [
-      "Tier 1 analysts triage alerts against playbooks; Tier 2 analysts prove root cause, scope lateral movement, and write the detections Tier 1 uses tomorrow.",
-      "To level up, stop collecting generic theory and build repeatable muscle memory in KQL/SPL query writing, Windows Event IDs, and endpoint process-tree forensics.",
-      "Save this roadmap and pick one skill block to master over the next 30 days."
-    ],
-    "hashtags": [
-      "#CyberSecurity",
-      "#CyberCareer",
-      "#SOCAnalyst",
-      "#InfoSec",
-      "#InfoSecJobs",
-      "#DFIR",
-      "#BlueTeam",
-      "#ThreatHunting",
-      "#CyberAwareness",
-      "#SecurityOperations",
-      "#EthicalHacking"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-11/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
