@@ -22,5 +22,13 @@
     "media_id": "18120908762118442",
     "domain": "Career Guidance in Cybersecurity",
     "content_format": "Career and learning roadmaps"
+  },
+  {
+    "topic_id": "2026-12-12-owasp-bola-idor-explainer",
+    "date": "2026-12-12",
+    "slot": "afternoon_tech",
+    "media_id": "17955698133052872",
+    "domain": "OWASP Top 10",
+    "content_format": "Beginner-friendly technical explainers"
   }
 ]
