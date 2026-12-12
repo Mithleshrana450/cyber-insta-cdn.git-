@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-12-contracon-fortigate-238-exposed",
+    "date": "2026-12-12",
+    "slot": "morning_news",
+    "domain": "Cyber Threat Intelligence",
+    "content_format": "Real-world attack case studies",
+    "hook": "A leaked ransomware staging server just exposed 238 compromised FortiGate firewalls across 27 countries.",
+    "paragraphs": [
+      "SOCRadar researchers uncovered an exposed staging server operated by a Contracon ransomware affiliate in December 2026, revealing active compromises across 238 Fortinet FortiGate firewalls in 27 countries.",
+      "Investigators found attackers abused authentication bypass flaw CVE-2024-55591 to create rogue 'forticloud-sync' admin accounts and FortiOS automation stitches that survived password resets.",
+      "Defenders should immediately audit local firewall admins, review FortiOS automation stitches, patch exposed edge appliances, and restrict management interfaces off the public internet."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#ThreatIntelligence",
+      "#Ransomware",
+      "#Fortinet",
+      "#NetworkSecurity",
+      "#InfoSec",
+      "#BlueTeam",
+      "#DFIR",
+      "#CyberAwareness",
+      "#VulnerabilityManagement",
+      "#SOC"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-12-owasp-bola-idor-explainer",
+    "date": "2026-12-12",
+    "slot": "afternoon_tech",
+    "domain": "OWASP Top 10",
+    "content_format": "Beginner-friendly technical explainers",
+    "hook": "Why a valid login token still lets attackers read another user's data if APIs skip one check.",
+    "paragraphs": [
+      "Broken Object Level Authorization (BOLA, often called IDOR) sits at the top of API security risks because authentication proves who you are\u2014not what records you own.",
+      "When an endpoint accepts `/api/v1/orders/1042` without checking whether the session user owns order `1042`, changing one ID in an authorized test lab exposes someone else's data.",
+      "Always enforce server-side ownership checks tied to the authenticated session, use unpredictable UUIDs where appropriate, and write automated authorization tests for every endpoint."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#OWASP",
+      "#WebSecurity",
+      "#AppSec",
+      "#APISecurity",
+      "#BugBounty",
+      "#EthicalHacking",
+      "#PenetrationTesting",
+      "#InfoSec",
+      "#SecureCoding",
+      "#DevSecOps"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-12-ethical-hacking-myths-vs-reality",
+    "date": "2026-12-12",
+    "slot": "evening_career",
+    "domain": "Ethical Hacking & Penetration Testing",
+    "content_format": "Common hacking myths vs reality",
+    "hook": "Hollywood made hacking look like fast green terminals. Real ethical hacking looks completely different.",
+    "paragraphs": [
+      "Most beginners think memorizing dozens of Kali Linux tools makes them ready for penetration testing. In reality, deep understanding of TCP/IP, HTTP, and Linux internals matters far more.",
+      "Professional security researchers spend most of their time reading documentation, mapping attack surfaces methodically, and writing clear remediation reports inside strict legal scope.",
+      "Focus on fundamentals first, practice exclusively in authorized environments like home labs or legal CTF platforms, and document everything you learn."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#EthicalHacking",
+      "#PenetrationTesting",
+      "#InfoSec",
+      "#CyberAwareness",
+      "#KaliLinux",
+      "#BugBounty",
+      "#CyberCareer",
+      "#SecurityResearch",
+      "#OnlineSafety"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-12/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
