@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-13-iis2bleed-cve-2026-145705",
-    "date": "2026-12-13",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "IIS2Bleed (CVE-2026-145705) lets unauthenticated requests leak ASP.NET machine keys from Windows memory.",
-    "paragraphs": [
-      "Disclosed in the December 2026 Patch Tuesday cycle, IIS2Bleed (CVE-2026-145705) is an out-of-bounds read vulnerability inside the Windows HTTP.sys kernel-mode driver affecting Microsoft IIS servers.",
-      "Using malformed HTTP/2 or HTTP/3 byte-range requests, attackers can read adjacent memory\u2014potentially exposing web.config ASP.NET machineKey secrets used to forge malicious ViewState payloads for remote code execution.",
-      "Apply Microsoft's December 2026 Windows updates immediately, rotate exposed ASP.NET machine keys after patching, and inspect IIS worker process telemetry for suspicious activity."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CVE2026145705",
-      "#IIS2Bleed",
-      "#InfoSec",
-      "#PatchTuesday",
-      "#BlueTeam",
-      "#WindowsSecurity",
-      "#ThreatIntelligence",
-      "#VulnerabilityManagement",
-      "#SOC",
-      "#CyberAwareness"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-13-nmap-lab-triage-flags",
     "date": "2026-12-13",

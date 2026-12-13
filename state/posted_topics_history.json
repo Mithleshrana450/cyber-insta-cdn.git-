@@ -46,5 +46,13 @@
     "media_id": "18357080521265003",
     "domain": "Ethical Hacking & Penetration Testing",
     "content_format": "Common hacking myths vs reality"
+  },
+  {
+    "topic_id": "2026-12-13-iis2bleed-cve-2026-145705",
+    "date": "2026-12-13",
+    "slot": "morning_news",
+    "media_id": "18362424085169517",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]
