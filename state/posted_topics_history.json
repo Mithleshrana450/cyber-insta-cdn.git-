@@ -54,5 +54,13 @@
     "media_id": "18362424085169517",
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Cybersecurity news and threat alerts"
+  },
+  {
+    "topic_id": "2026-12-13-nmap-lab-triage-flags",
+    "date": "2026-12-13",
+    "slot": "afternoon_tech",
+    "media_id": "17967185688344140",
+    "domain": "Security Tools and Techniques",
+    "content_format": "Security tool introductions"
   }
 ]

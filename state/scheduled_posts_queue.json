@@ -1,40 +1,6 @@
 {
   "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2026-12-13-nmap-lab-triage-flags",
-    "date": "2026-12-13",
-    "slot": "afternoon_tech",
-    "domain": "Security Tools and Techniques",
-    "content_format": "Security tool introductions",
-    "hook": "Stop running noisy default Nmap scans. These 3 flags map authorized lab targets cleanly.",
-    "paragraphs": [
-      "Most beginners run a bare Nmap scan that checks only the top 1,000 TCP ports and misses hidden services running on high ports inside lab environments.",
-      "Combining `-p-` full-port discovery with `-sC -sV` service fingerprinting and `-oA` structured logging gives you repeatable visibility without re-scanning the same host twice.",
-      "Practice these flags strictly inside your own home lab VMs or authorized CTF targets, and always document open ports before moving to manual verification."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#Nmap",
-      "#EthicalHacking",
-      "#PenetrationTesting",
-      "#KaliLinux",
-      "#LinuxSecurity",
-      "#NetworkSecurity",
-      "#SecurityTools",
-      "#InfoSec",
-      "#BlueTeam",
-      "#HomeLab"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-13-phishing-url-quiz",
     "date": "2026-12-13",
