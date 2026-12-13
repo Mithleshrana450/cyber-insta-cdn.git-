@@ -62,5 +62,13 @@
     "media_id": "17967185688344140",
     "domain": "Security Tools and Techniques",
     "content_format": "Security tool introductions"
+  },
+  {
+    "topic_id": "2026-12-13-phishing-url-quiz",
+    "date": "2026-12-13",
+    "slot": "evening_career",
+    "media_id": "18134379094871869",
+    "domain": "Phishing Attacks & Prevention",
+    "content_format": "Cybersecurity quizzes and challenges"
   }
 ]

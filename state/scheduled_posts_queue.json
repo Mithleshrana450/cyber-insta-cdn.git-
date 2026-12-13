@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-13-phishing-url-quiz",
-    "date": "2026-12-13",
-    "slot": "evening_career",
-    "domain": "Phishing Attacks & Prevention",
-    "content_format": "Cybersecurity quizzes and challenges",
-    "hook": "Quick security test: Who actually owns login.live.com.verify-auth.co/signin?",
-    "paragraphs": [
-      "Modern phishing kits rarely rely on obvious typos anymore. Instead, they abuse deceptive subdomains and Punycode lookalike domains so a quick glance on mobile looks completely legitimate.",
-      "In `https://login.live.com.verify-auth.co/signin`, everything before `verify-auth.co` is just a subdomain controlled by the attacker\u2014meaning your credentials go straight to `verify-auth.co`.",
-      "Build a zero-trust login habit: read domains from right to left before the first slash, navigate via saved bookmarks, and protect every account with FIDO2 passkeys or hardware security keys."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#Phishing",
-      "#CyberAwareness",
-      "#OnlineSafety",
-      "#SocialEngineering",
-      "#InfoSec",
-      "#DataPrivacy",
-      "#Authentication",
-      "#BlueTeam",
-      "#SecurityAwareness"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-13/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
