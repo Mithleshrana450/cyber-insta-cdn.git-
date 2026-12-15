@@ -34,41 +34,7 @@
     ],
     "status": "queued"
   },
-  "afternoon_tech": {
-    "topic_id": "2026-12-16-python-ssh-log-triage",
-    "date": "2026-12-16",
-    "slot": "afternoon_tech",
-    "domain": "Python for Cybersecurity",
-    "content_format": "Educational carousel posts",
-    "hook": "Hunt noisy SSH brute-force attempts in Linux auth logs using 15 lines of pure Python.",
-    "paragraphs": [
-      "You do not always need a full SIEM just to triage a suspicious Linux host in your home lab. Python's built-in `re` and `collections` modules turn raw `/var/log/auth.log` lines into actionable intelligence fast.",
-      "By extracting source IP addresses from `Failed password` events and ranking them with `Counter.most_common()`, defenders immediately surface automated scanners hammering SSH.",
-      "Pair log triage scripts with strong SSH hardening: disable password authentication, require Ed25519 keys, and restrict port 22 via host firewall rules."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#PythonForSecurity",
-      "#LinuxSecurity",
-      "#BlueTeam",
-      "#DFIR",
-      "#SOC",
-      "#ThreatHunting",
-      "#InfoSec",
-      "#SysAdmin",
-      "#Automation",
-      "#EthicalHacking"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-16-auth-mfa-takeover-defense",
     "date": "2026-12-16",
