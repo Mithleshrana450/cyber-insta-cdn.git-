@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-16-vite-cve-2026-140097-kev",
+    "date": "2026-12-16",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "CISA added Vite RCE flaw CVE-2026-140097 to KEV and ordered forensic triage on exposed dev hosts.",
+    "paragraphs": [
+      "CISA added CVE-2026-140097\u2014an improper output escaping vulnerability in Vite\u2014to the Known Exploited Vulnerabilities catalog on December 11, 2026, setting an emergency remediation deadline under BOD 26-04.",
+      "Crafted module identifiers can trigger remote code execution on vulnerable Vite instances, placing developer workstations and CI/CD runners holding npm tokens or cloud credentials directly at risk.",
+      "Upgrade Vite immediately, never expose local dev servers directly to untrusted networks, and perform forensic triage plus secret rotation if any build host was reachable prior to patching."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CVE2026140097",
+      "#CISA",
+      "#AppSec",
+      "#DevSecOps",
+      "#SupplyChainSecurity",
+      "#InfoSec",
+      "#BlueTeam",
+      "#VulnerabilityManagement",
+      "#ThreatIntelligence",
+      "#WebSecurity"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-16-python-ssh-log-triage",
+    "date": "2026-12-16",
+    "slot": "afternoon_tech",
+    "domain": "Python for Cybersecurity",
+    "content_format": "Educational carousel posts",
+    "hook": "Hunt noisy SSH brute-force attempts in Linux auth logs using 15 lines of pure Python.",
+    "paragraphs": [
+      "You do not always need a full SIEM just to triage a suspicious Linux host in your home lab. Python's built-in `re` and `collections` modules turn raw `/var/log/auth.log` lines into actionable intelligence fast.",
+      "By extracting source IP addresses from `Failed password` events and ranking them with `Counter.most_common()`, defenders immediately surface automated scanners hammering SSH.",
+      "Pair log triage scripts with strong SSH hardening: disable password authentication, require Ed25519 keys, and restrict port 22 via host firewall rules."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#PythonForSecurity",
+      "#LinuxSecurity",
+      "#BlueTeam",
+      "#DFIR",
+      "#SOC",
+      "#ThreatHunting",
+      "#InfoSec",
+      "#SysAdmin",
+      "#Automation",
+      "#EthicalHacking"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-16-auth-mfa-takeover-defense",
+    "date": "2026-12-16",
+    "slot": "evening_career",
+    "domain": "Password Security & Authentication",
+    "content_format": "Cybersecurity awareness tips",
+    "hook": "Reusing passwords or relying on SMS codes? These 5 habits stop real account takeovers.",
+    "paragraphs": [
+      "Most account compromises do not start with zero-day exploits\u2014they start with leaked credentials replayed across multiple websites by automated credential-stuffing bots.",
+      "Upgrading from SMS one-time codes to FIDO2 hardware keys or passkeys blocks Adversary-in-the-Middle phishing proxies because authentication is cryptographically bound to the real domain.",
+      "Lock down your primary recovery email first, store unique passphrases in a reputable password manager, and audit active login sessions regularly."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CyberAwareness",
+      "#PasswordSecurity",
+      "#MFA",
+      "#OnlineSafety",
+      "#DataPrivacy",
+      "#InfoSec",
+      "#IdentitySecurity",
+      "#Passkeys",
+      "#SecurityAwareness"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
