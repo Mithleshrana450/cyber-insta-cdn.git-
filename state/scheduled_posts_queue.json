@@ -35,38 +35,5 @@
     "status": "queued"
   },
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-16-auth-mfa-takeover-defense",
-    "date": "2026-12-16",
-    "slot": "evening_career",
-    "domain": "Password Security & Authentication",
-    "content_format": "Cybersecurity awareness tips",
-    "hook": "Reusing passwords or relying on SMS codes? These 5 habits stop real account takeovers.",
-    "paragraphs": [
-      "Most account compromises do not start with zero-day exploits\u2014they start with leaked credentials replayed across multiple websites by automated credential-stuffing bots.",
-      "Upgrading from SMS one-time codes to FIDO2 hardware keys or passkeys blocks Adversary-in-the-Middle phishing proxies because authentication is cryptographically bound to the real domain.",
-      "Lock down your primary recovery email first, store unique passphrases in a reputable password manager, and audit active login sessions regularly."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CyberAwareness",
-      "#PasswordSecurity",
-      "#MFA",
-      "#OnlineSafety",
-      "#DataPrivacy",
-      "#InfoSec",
-      "#IdentitySecurity",
-      "#Passkeys",
-      "#SecurityAwareness"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }

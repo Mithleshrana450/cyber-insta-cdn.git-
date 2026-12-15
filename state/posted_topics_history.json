@@ -78,5 +78,13 @@
     "media_id": "17927785092221520",
     "domain": "Python for Cybersecurity",
     "content_format": "Educational carousel posts"
+  },
+  {
+    "topic_id": "2026-12-16-auth-mfa-takeover-defense",
+    "date": "2026-12-16",
+    "slot": "evening_career",
+    "media_id": "18117008540147948",
+    "domain": "Password Security & Authentication",
+    "content_format": "Cybersecurity awareness tips"
   }
 ]
