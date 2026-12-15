@@ -86,5 +86,13 @@
     "media_id": "18117008540147948",
     "domain": "Password Security & Authentication",
     "content_format": "Cybersecurity awareness tips"
+  },
+  {
+    "topic_id": "2026-12-16-vite-cve-2026-140097-kev",
+    "date": "2026-12-16",
+    "slot": "morning_news",
+    "media_id": "18094052231305551",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]

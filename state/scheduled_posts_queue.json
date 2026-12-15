@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-16-vite-cve-2026-140097-kev",
-    "date": "2026-12-16",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "CISA added Vite RCE flaw CVE-2026-140097 to KEV and ordered forensic triage on exposed dev hosts.",
-    "paragraphs": [
-      "CISA added CVE-2026-140097\u2014an improper output escaping vulnerability in Vite\u2014to the Known Exploited Vulnerabilities catalog on December 11, 2026, setting an emergency remediation deadline under BOD 26-04.",
-      "Crafted module identifiers can trigger remote code execution on vulnerable Vite instances, placing developer workstations and CI/CD runners holding npm tokens or cloud credentials directly at risk.",
-      "Upgrade Vite immediately, never expose local dev servers directly to untrusted networks, and perform forensic triage plus secret rotation if any build host was reachable prior to patching."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CVE2026140097",
-      "#CISA",
-      "#AppSec",
-      "#DevSecOps",
-      "#SupplyChainSecurity",
-      "#InfoSec",
-      "#BlueTeam",
-      "#VulnerabilityManagement",
-      "#ThreatIntelligence",
-      "#WebSecurity"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": null,
   "evening_career": null
 }
