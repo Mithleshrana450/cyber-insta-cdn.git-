@@ -34,41 +34,7 @@
     ],
     "status": "queued"
   },
-  "afternoon_tech": {
-    "topic_id": "2026-12-16-ffuf-lab-content-discovery",
-    "date": "2026-12-16",
-    "slot": "afternoon_tech",
-    "domain": "Web Application Security",
-    "content_format": "Ethical hacking tutorials",
-    "hook": "Stop guessing hidden web paths blindly. Fuzz authorized lab apps cleanly with ffuf.",
-    "paragraphs": [
-      "Inside an authorized web security lab, discovering unlinked endpoints and admin panels quickly helps you map the full attack surface before testing business logic.",
-      "With `ffuf`, you can match status codes (`-mc 200,403`) and filter out noisy custom error page lengths (`-fs`) so only real endpoints show up in your terminal.",
-      "Always keep fuzzing strictly inside owned home labs or explicitly authorized bug bounty scopes, and throttle speed with `-rate` so you never overload test targets."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#WebSecurity",
-      "#EthicalHacking",
-      "#BugBounty",
-      "#AppSec",
-      "#PenetrationTesting",
-      "#OWASP",
-      "#KaliLinux",
-      "#InfoSec",
-      "#SecurityTools",
-      "#HomeLab"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-16-dfir-deleted-files-carving",
     "date": "2026-12-16",
