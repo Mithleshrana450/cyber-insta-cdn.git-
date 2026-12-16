@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-17-vcenter-cve-2026-123903-kev",
+    "date": "2026-12-17",
+    "slot": "morning_news",
+    "domain": "Cyber Threat Intelligence",
+    "content_format": "Real-world attack case studies",
+    "hook": "CISA added a CVSS 9.8 VMware vCenter auth bypass (CVE-2026-123903) to KEV after active attacks.",
+    "paragraphs": [
+      "On December 16, 2026, CISA added Broadcom VMware vCenter Server vulnerability CVE-2026-123903 (CVSS 9.8) to its Known Exploited Vulnerabilities catalog due to active exploitation.",
+      "The improper authentication flaw in vCenter's Directory Service (`vmdir`) lets unauthenticated remote attackers bypass login checks, create rogue admin accounts, and compromise vCenter Single Sign-On (SSO).",
+      "Apply Broadcom's security patches immediately, isolate vCenter management interfaces away from public or untrusted networks, and audit `vmdir` logs and admin accounts for unauthorized changes."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CVE2026123903",
+      "#CISA",
+      "#VMware",
+      "#vCenter",
+      "#ThreatIntelligence",
+      "#InfoSec",
+      "#BlueTeam",
+      "#VulnerabilityManagement",
+      "#NetworkSecurity",
+      "#SOC"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-16-ffuf-lab-content-discovery",
+    "date": "2026-12-16",
+    "slot": "afternoon_tech",
+    "domain": "Web Application Security",
+    "content_format": "Ethical hacking tutorials",
+    "hook": "Stop guessing hidden web paths blindly. Fuzz authorized lab apps cleanly with ffuf.",
+    "paragraphs": [
+      "Inside an authorized web security lab, discovering unlinked endpoints and admin panels quickly helps you map the full attack surface before testing business logic.",
+      "With `ffuf`, you can match status codes (`-mc 200,403`) and filter out noisy custom error page lengths (`-fs`) so only real endpoints show up in your terminal.",
+      "Always keep fuzzing strictly inside owned home labs or explicitly authorized bug bounty scopes, and throttle speed with `-rate` so you never overload test targets."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#WebSecurity",
+      "#EthicalHacking",
+      "#BugBounty",
+      "#AppSec",
+      "#PenetrationTesting",
+      "#OWASP",
+      "#KaliLinux",
+      "#InfoSec",
+      "#SecurityTools",
+      "#HomeLab"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-16-dfir-deleted-files-carving",
+    "date": "2026-12-16",
+    "slot": "evening_career",
+    "domain": "Digital Forensics",
+    "content_format": "Interesting cybersecurity facts",
+    "hook": "Emptying the Recycle Bin does not erase your files. Here is what DFIR analysts see on disk.",
+    "paragraphs": [
+      "When you delete a file on most filesystems, the operating system only marks its directory pointer and metadata entry as free space\u2014leaving the actual file bytes intact on storage.",
+      "Digital forensics investigators use file carving tools to scan unallocated disk sectors for known file headers like `FF D8 FF` (JPEG) or `%PDF` to recover artifacts long after deletion.",
+      "For real data privacy when retiring or selling devices, enable full-disk encryption from day one and use cryptographic erase or secure wipe utilities."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#DigitalForensics",
+      "#DFIR",
+      "#InfoSec",
+      "#DataPrivacy",
+      "#OnlineSafety",
+      "#BlueTeam",
+      "#IncidentResponse",
+      "#CyberAwareness",
+      "#LinuxSecurity"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
