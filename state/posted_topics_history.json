@@ -102,5 +102,13 @@
     "media_id": "18125530780945722",
     "domain": "Web Application Security",
     "content_format": "Ethical hacking tutorials"
+  },
+  {
+    "topic_id": "2026-12-16-dfir-deleted-files-carving",
+    "date": "2026-12-16",
+    "slot": "evening_career",
+    "media_id": "17876756895642849",
+    "domain": "Digital Forensics",
+    "content_format": "Interesting cybersecurity facts"
   }
 ]

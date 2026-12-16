@@ -35,38 +35,5 @@
     "status": "queued"
   },
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-16-dfir-deleted-files-carving",
-    "date": "2026-12-16",
-    "slot": "evening_career",
-    "domain": "Digital Forensics",
-    "content_format": "Interesting cybersecurity facts",
-    "hook": "Emptying the Recycle Bin does not erase your files. Here is what DFIR analysts see on disk.",
-    "paragraphs": [
-      "When you delete a file on most filesystems, the operating system only marks its directory pointer and metadata entry as free space\u2014leaving the actual file bytes intact on storage.",
-      "Digital forensics investigators use file carving tools to scan unallocated disk sectors for known file headers like `FF D8 FF` (JPEG) or `%PDF` to recover artifacts long after deletion.",
-      "For real data privacy when retiring or selling devices, enable full-disk encryption from day one and use cryptographic erase or secure wipe utilities."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#DigitalForensics",
-      "#DFIR",
-      "#InfoSec",
-      "#DataPrivacy",
-      "#OnlineSafety",
-      "#BlueTeam",
-      "#IncidentResponse",
-      "#CyberAwareness",
-      "#LinuxSecurity"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-16/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
