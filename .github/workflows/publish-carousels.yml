@@ -16,9 +16,6 @@ on:
           - morning_news
           - afternoon_tech
           - evening_career
-  schedule:
-    # Run every 15 minutes to reliably catch 10:00 AM, 2:00 PM, and 6:30 PM IST windows
-    - cron: "*/15 * * * *"
 
 concurrency:
   group: publish-carousels-state
@@ -42,12 +39,21 @@ jobs:
       - name: Resolve slot
         id: resolve
         shell: bash
+        env:
+          INPUT_SLOT: ${{ inputs.slot }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ github.event.inputs.slot }}" ]; then
-            SLOT="${{ github.event.inputs.slot }}"
-          else
+          SLOT="$(printf '%s' "${INPUT_SLOT:-}" | tr -d '[:space:]')"
+          if [ -z "$SLOT" ]; then
             SLOT="auto"
           fi
+          case "$SLOT" in
+            auto|morning_news|afternoon_tech|evening_career)
+              ;;
+            *)
+              echo "Invalid slot input: $SLOT" >&2
+              exit 1
+              ;;
+          esac
           echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
           echo "Resolved slot: $SLOT"
 
