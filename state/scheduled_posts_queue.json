@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-17-bug-bounty-30day-roadmap",
-    "date": "2026-12-17",
-    "slot": "evening_career",
-    "domain": "Bug Bounty & Vulnerability Research",
-    "content_format": "Career and learning roadmaps",
-    "hook": "Want your first valid bug bounty report without burning out? Follow this focused 30-day plan.",
-    "paragraphs": [
-      "Most beginners burn out in bug bounty because they launch automated scanners across huge programs without understanding how modern web applications handle sessions, APIs, and authorization.",
-      "Spend your first month mastering HTTP fundamentals in PortSwigger Web Security Academy, then specialize deeply in one high-impact bug class like IDOR, XSS, or SSRF inside authorized public programs.",
-      "When you find a reproducible issue, write a concise report with clear steps, realistic impact, and remediation guidance\u2014and always stay strictly within program scope."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#BugBounty",
-      "#EthicalHacking",
-      "#WebSecurity",
-      "#AppSec",
-      "#OWASP",
-      "#PenetrationTesting",
-      "#CyberCareer",
-      "#InfoSec",
-      "#VulnerabilityResearch"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }

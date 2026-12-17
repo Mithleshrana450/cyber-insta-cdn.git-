@@ -126,5 +126,13 @@
     "media_id": "18133202098870056",
     "domain": "Malware Analysis & Research",
     "content_format": "Beginner-friendly technical explainers"
+  },
+  {
+    "topic_id": "2026-12-17-bug-bounty-30day-roadmap",
+    "date": "2026-12-17",
+    "slot": "evening_career",
+    "media_id": "17965580256268083",
+    "domain": "Bug Bounty & Vulnerability Research",
+    "content_format": "Career and learning roadmaps"
   }
 ]
