@@ -110,5 +110,13 @@
     "media_id": "17876756895642849",
     "domain": "Digital Forensics",
     "content_format": "Interesting cybersecurity facts"
+  },
+  {
+    "topic_id": "2026-12-17-vcenter-cve-2026-123903-kev",
+    "date": "2026-12-17",
+    "slot": "morning_news",
+    "media_id": "18444896230181751",
+    "domain": "Cyber Threat Intelligence",
+    "content_format": "Real-world attack case studies"
   }
 ]

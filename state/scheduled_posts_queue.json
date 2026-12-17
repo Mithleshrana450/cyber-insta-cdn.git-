@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-17-vcenter-cve-2026-123903-kev",
-    "date": "2026-12-17",
-    "slot": "morning_news",
-    "domain": "Cyber Threat Intelligence",
-    "content_format": "Real-world attack case studies",
-    "hook": "CISA added a CVSS 9.8 VMware vCenter auth bypass (CVE-2026-123903) to KEV after active attacks.",
-    "paragraphs": [
-      "On December 16, 2026, CISA added Broadcom VMware vCenter Server vulnerability CVE-2026-123903 (CVSS 9.8) to its Known Exploited Vulnerabilities catalog due to active exploitation.",
-      "The improper authentication flaw in vCenter's Directory Service (`vmdir`) lets unauthenticated remote attackers bypass login checks, create rogue admin accounts, and compromise vCenter Single Sign-On (SSO).",
-      "Apply Broadcom's security patches immediately, isolate vCenter management interfaces away from public or untrusted networks, and audit `vmdir` logs and admin accounts for unauthorized changes."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CVE2026123903",
-      "#CISA",
-      "#VMware",
-      "#vCenter",
-      "#ThreatIntelligence",
-      "#InfoSec",
-      "#BlueTeam",
-      "#VulnerabilityManagement",
-      "#NetworkSecurity",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-17/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-17-static-malware-triage-linux",
     "date": "2026-12-17",
