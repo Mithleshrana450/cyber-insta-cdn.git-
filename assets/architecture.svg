@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 320" width="100%" role="img" aria-label="Cyber Insta Carousel Pipeline Architecture">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0B0F17" />
+    </linearGradient>
+
+    <linearGradient id="neonBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF9C" />
+      <stop offset="50%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+
+    <filter id="glowGreen" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00FF9C" />
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00E5FF" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3B82F6" />
+    </marker>
+
+    <!-- Connector Paths for animateMotion -->
+    <path id="conn1" d="M 244 148 L 296 148" />
+    <path id="conn2" d="M 516 148 L 568 148" />
+    <path id="conn3" d="M 788 148 L 840 148" />
+    <path id="feedbackPath" d="M 678 210 L 678 256 L 406 256 L 406 210" />
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="1116" height="316" rx="16" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="2" y="2" width="1116" height="316" rx="16" fill="url(#gridPattern)" />
+
+  <!-- Top Terminal Header Bar -->
+  <rect x="18" y="16" width="1084" height="34" rx="8" fill="#0B0F17" stroke="#1E293B" stroke-width="1" />
+  <circle cx="38" cy="33" r="5" fill="#EF4444" />
+  <circle cx="56" cy="33" r="5" fill="#F59E0B" />
+  <circle cx="74" cy="33" r="5" fill="#00FF9C" />
+  <text x="96" y="37" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="12.5" letter-spacing="0.6">
+    cyber-insta-cdn // ZERO-COST CLOUD PUBLISHING PIPELINE (IST: 10:00 · 14:00 · 18:30)
+  </text>
+  <circle cx="1078" cy="33" r="4.5" fill="#00FF9C" filter="url(#glowGreen)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Stage 1: Local Generator -->
+  <g transform="translate(24, 86)">
+    <rect width="220" height="124" rx="12" fill="#0B0F17" stroke="#00FF9C" stroke-width="1.6" filter="url(#glowGreen)" />
+    <rect x="0" y="0" width="220" height="4" rx="2" fill="#00FF9C" />
+    <text x="16" y="28" fill="#00FF9C" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold">STAGE 01 // BUILD</text>
+    <text x="16" y="54" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold">Local Generator</text>
+    <text x="16" y="76" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11.5">Pillow 1080x1080 RGB</text>
+    <text x="16" y="95" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11.5">22 Domains · 12 Formats</text>
+    <text x="16" y="113" fill="#00E5FF" font-family="Consolas, 'Courier New', monospace" font-size="11">Safe Zone: x 135..945</text>
+  </g>
+
+  <!-- Stage 2: GitHub CDN + State -->
+  <g transform="translate(296, 86)">
+    <rect width="220" height="124" rx="12" fill="#0B0F17" stroke="#00E5FF" stroke-width="1.6" />
+    <rect x="0" y="0" width="220" height="4" rx="2" fill="#00E5FF" />
+    <text x="16" y="28" fill="#00E5FF" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold">STAGE 02 // HOST</text>
+    <text x="16" y="54" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold">GitHub CDN + State</text>
+    <text x="16" y="76" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11.5">raw.githubusercontent.com</text>
+    <text x="16" y="95" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11.5">insta_slides/YYYY-MM-DD/</text>
+    <text x="16" y="113" fill="#00FF9C" font-family="Consolas, 'Courier New', monospace" font-size="11">state/*.json (Queue/Hist)</text>
+  </g>
+
+  <!-- Stage 3: cron-job.org / Actions -->
+  <g transform="translate(568, 86)">
+    <rect width="220" height="124" rx="12" fill="#0B0F17" stroke="#3B82F6" stroke-width="1.6" />
+    <rect x="0" y="0" width="220" height="4" rx="2" fill="#3B82F6" />
+    <text x="16" y="28" fill="#3B82F6" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold">STAGE 03 // TRIGGER</text>
+    <text x="16" y="54" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold">cron-job.org / Actions</text>
+    <text x="16" y="76" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11.5">workflow_dispatch (IST)</text>
+    <text x="16" y="95" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11.5">scripts/publish_carousel.py</text>
+    <text x="16" y="113" fill="#00E5FF" font-family="Consolas, 'Courier New', monospace" font-size="11">Python 3.12 Stdlib Only</text>
+  </g>
+
+  <!-- Stage 4: Meta Graph API -> Instagram -->
+  <g transform="translate(840, 86)">
+    <rect width="256" height="124" rx="12" fill="#0B0F17" stroke="url(#neonBorder)" stroke-width="1.8" filter="url(#glowGreen)" />
+    <rect x="0" y="0" width="256" height="4" rx="2" fill="url(#neonBorder)" />
+    <text x="16" y="28" fill="#00FF9C" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold">STAGE 04 // PUBLISH</text>
+    <text x="16" y="54" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold">Meta Graph API &#x2192; Instagram</text>
+    <text x="16" y="76" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11.5">5x Containers &#x2192; CAROUSEL</text>
+    <text x="16" y="95" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11.5">Poll FINISHED &#x2192; media_publish</text>
+    <text x="16" y="113" fill="#00FF9C" font-family="Consolas, 'Courier New', monospace" font-size="11">@404.FEELINGS // @cr4ckm4st3r450</text>
+  </g>
+
+  <!-- Forward Connectors -->
+  <line x1="244" y1="148" x2="292" y2="148" stroke="#00FF9C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrowGreen)">
+    <animate attributeName="stroke-dashoffset" from="14" to="0" dur="1.2s" repeatCount="indefinite" />
+  </line>
+  <line x1="516" y1="148" x2="564" y2="148" stroke="#00E5FF" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrowCyan)">
+    <animate attributeName="stroke-dashoffset" from="14" to="0" dur="1.2s" repeatCount="indefinite" />
+  </line>
+  <line x1="788" y1="148" x2="836" y2="148" stroke="#3B82F6" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrowBlue)">
+    <animate attributeName="stroke-dashoffset" from="14" to="0" dur="1.2s" repeatCount="indefinite" />
+  </line>
+
+  <!-- State Sync Feedback Arrow -->
+  <path d="M 678 210 L 678 256 L 406 256 L 406 214" fill="none" stroke="#00FF9C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrowGreen)">
+    <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.6s" repeatCount="indefinite" />
+  </path>
+  <rect x="446" y="242" width="192" height="24" rx="6" fill="#070B14" stroke="#1E293B" stroke-width="1" />
+  <text x="542" y="258" text-anchor="middle" fill="#00FF9C" font-family="Consolas, 'Courier New', monospace" font-size="11">
+    git push state/*.json [dedup]
+  </text>
+
+  <!-- Animated Data Dots -->
+  <circle r="4.5" fill="#00FF9C" filter="url(#glowGreen)">
+    <animateMotion dur="1.6s" repeatCount="indefinite">
+      <mpath href="#conn1" />
+    </animateMotion>
+  </circle>
+  <circle r="4.5" fill="#00E5FF" filter="url(#glowGreen)">
+    <animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite">
+      <mpath href="#conn2" />
+    </animateMotion>
+  </circle>
+  <circle r="4.5" fill="#3B82F6" filter="url(#glowGreen)">
+    <animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite">
+      <mpath href="#conn3" />
+    </animateMotion>
+  </circle>
+  <circle r="4" fill="#00FF9C" filter="url(#glowGreen)">
+    <animateMotion dur="2.6s" repeatCount="indefinite">
+      <mpath href="#feedbackPath" />
+    </animateMotion>
+  </circle>
+
+  <!-- Footer Status Caption -->
+  <text x="560" y="298" text-anchor="middle" fill="#64748B" font-family="Consolas, 'Courier New', monospace" font-size="11">
+    [STATUS: ARMED] · Zero-PC Cloud Execution · Graph API v21.0 · Anti-Double-Post Slot Lock
+  </text>
+</svg>
