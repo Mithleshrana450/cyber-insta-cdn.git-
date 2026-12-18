@@ -150,5 +150,13 @@
     "media_id": "18128358148920328",
     "domain": "Network Security",
     "content_format": "Security tool introductions"
+  },
+  {
+    "topic_id": "2026-12-18-ai-phishing-deepfake-defense",
+    "date": "2026-12-18",
+    "slot": "evening_career",
+    "media_id": "18663054967047681",
+    "domain": "AI-powered Cybersecurity",
+    "content_format": "Cybersecurity awareness tips"
   }
 ]

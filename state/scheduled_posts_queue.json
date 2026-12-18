@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-18-ai-phishing-deepfake-defense",
-    "date": "2026-12-18",
-    "slot": "evening_career",
-    "domain": "AI-powered Cybersecurity",
-    "content_format": "Cybersecurity awareness tips",
-    "hook": "Bad grammar no longer catches phishing. Here is how to stop AI-crafted lures and voice clones.",
-    "paragraphs": [
-      "Generative AI lets attackers produce fluent, context-rich emails and clone executive voices from short public audio clips, erasing the old telltale typos people used to rely on.",
-      "Modern social engineering relies on manufactured urgency, secrecy, and spoofed caller IDs to rush targets past normal verification steps.",
-      "Neutralize AI-assisted scams with one rule: verify every urgent payment, access, or MFA request out-of-band using a pre-saved number or passkey authentication."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#AICybersecurity",
-      "#SocialEngineering",
-      "#Phishing",
-      "#CyberAwareness",
-      "#OnlineSafety",
-      "#DeepfakeDefense",
-      "#InfoSec",
-      "#DataPrivacy",
-      "#SecurityAwareness"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
