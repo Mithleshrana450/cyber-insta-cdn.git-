@@ -142,5 +142,13 @@
     "media_id": "17977167270078429",
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Cybersecurity news and threat alerts"
+  },
+  {
+    "topic_id": "2026-12-18-tshark-dns-tunneling-hunt",
+    "date": "2026-12-18",
+    "slot": "afternoon_tech",
+    "media_id": "18128358148920328",
+    "domain": "Network Security",
+    "content_format": "Security tool introductions"
   }
 ]

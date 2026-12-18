@@ -1,40 +1,6 @@
 {
   "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2026-12-18-tshark-dns-tunneling-hunt",
-    "date": "2026-12-18",
-    "slot": "afternoon_tech",
-    "domain": "Network Security",
-    "content_format": "Security tool introductions",
-    "hook": "Spot suspicious DNS beacons and data tunneling straight from your Linux terminal with tshark.",
-    "paragraphs": [
-      "Even locked-down corporate networks allow outbound DNS, making it a frequent channel for malware command-and-control beacons and slow data exfiltration.",
-      "With `tshark`, blue-team analysts can filter UDP port 53 requests in a lab PCAP and extract raw queried hostnames to spot abnormally long, high-entropy subdomains.",
-      "Combine terminal packet inspection with recursive DNS logging and block unauthorized direct outbound port 53 traffic from endpoint subnets."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#NetworkSecurity",
-      "#Wireshark",
-      "#tshark",
-      "#DFIR",
-      "#BlueTeam",
-      "#ThreatHunting",
-      "#LinuxSecurity",
-      "#PacketAnalysis",
-      "#InfoSec",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-18-ai-phishing-deepfake-defense",
     "date": "2026-12-18",
