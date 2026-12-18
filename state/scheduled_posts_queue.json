@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-18-cisco-asa-ftd-cve-2026-131524",
-    "date": "2026-12-18",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "Cisco ASA and FTD VPN servers face a CVSS 10.0 root RCE flaw (CVE-2026-131524) under active attack.",
-    "paragraphs": [
-      "On December 16, 2026, CISA added Cisco Secure Firewall ASA and FTD vulnerability CVE-2026-131524 (CVSS 10.0) to its Known Exploited Vulnerabilities catalog after Cisco confirmed active exploitation in the wild.",
-      "The heap buffer overflow resides in the VPN web server component, allowing unauthenticated remote attackers sending crafted HTTP requests to crash devices or execute arbitrary code as root.",
-      "Apply Cisco's fixed software releases immediately ahead of the December 19 federal remediation deadline, restrict management plane exposure, and audit VPN logs for unexpected restarts or compromise."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CVE2026131524",
-      "#CISA",
-      "#CiscoSecurity",
-      "#NetworkSecurity",
-      "#Firewall",
-      "#InfoSec",
-      "#BlueTeam",
-      "#ThreatIntelligence",
-      "#VulnerabilityManagement",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-18/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-18-tshark-dns-tunneling-hunt",
     "date": "2026-12-18",

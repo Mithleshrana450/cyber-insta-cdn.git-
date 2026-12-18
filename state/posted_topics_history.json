@@ -134,5 +134,13 @@
     "media_id": "17965580256268083",
     "domain": "Bug Bounty & Vulnerability Research",
     "content_format": "Career and learning roadmaps"
+  },
+  {
+    "topic_id": "2026-12-18-cisco-asa-ftd-cve-2026-131524",
+    "date": "2026-12-18",
+    "slot": "morning_news",
+    "media_id": "17977167270078429",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]
