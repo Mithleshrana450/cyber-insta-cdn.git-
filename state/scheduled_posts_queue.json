@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-19-mitel-micollab-8-kev-flaws",
+    "date": "2026-12-19",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "CISA just added 8 actively exploited Mitel MiCollab flaws\u2014including a CVSS 9.9 upload bug\u2014to KEV.",
+    "paragraphs": [
+      "On December 18, 2026, CISA added 8 Mitel MiCollab Audio, Web, and Video Conferencing vulnerabilities to its Known Exploited Vulnerabilities catalog following active in-the-wild exploitation detailed in Mitel advisory MISA-2026-0015.",
+      "The batch includes unrestricted file upload flaw CVE-2026-146868 (CVSS 9.9), multiple OS command injection bugs such as CVE-2026-146859 and CVE-2026-146888, and hard-coded credentials under CVE-2026-146879.",
+      "Patch exposed MiCollab servers immediately, restrict AWV administrative portals off the public internet, and conduct forensic log reviews for suspicious file uploads or unauthorized accounts."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CISA",
+      "#CVE2026146868",
+      "#Mitel",
+      "#InfoSec",
+      "#BlueTeam",
+      "#ThreatIntelligence",
+      "#VulnerabilityManagement",
+      "#NetworkSecurity",
+      "#SOC",
+      "#IncidentResponse"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-19-osint-crtsh-passive-recon",
+    "date": "2026-12-19",
+    "slot": "afternoon_tech",
+    "domain": "OSINT",
+    "content_format": "Ethical hacking tutorials",
+    "hook": "Discover subdomains silently using public Certificate Transparency logs\u2014no active scanning needed.",
+    "paragraphs": [
+      "Before sending a single packet to an authorized target or your own organization's external perimeter, passive OSINT lets you map exposed hostnames directly from public Certificate Transparency (CT) logs.",
+      "Every trusted TLS certificate issued for a domain is recorded publicly, meaning a quick `curl` + `jq` query against `crt.sh` surfaces forgotten staging portals and legacy subdomains in seconds.",
+      "Use this technique strictly on owned assets or authorized bug bounty scopes\u2014and if you are a defender, monitor your own CT logs to decommission orphaned DNS entries."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#OSINT",
+      "#EthicalHacking",
+      "#BugBounty",
+      "#Recon",
+      "#PenetrationTesting",
+      "#InfoSec",
+      "#BlueTeam",
+      "#LinuxSecurity",
+      "#WebSecurity",
+      "#AttackSurface"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-19-ransomware-32110-backups",
+    "date": "2026-12-19",
+    "slot": "evening_career",
+    "domain": "Ransomware Awareness",
+    "content_format": "Educational carousel posts",
+    "hook": "Ransomware crews hunt your backups before encrypting servers. Here is how 3-2-1-1-0 stops them.",
+    "paragraphs": [
+      "Modern ransomware gangs rarely encrypt endpoints first. Once inside a network, they target backup consoles, network storage shares, and Windows Volume Shadow Copies so victims cannot recover cleanly.",
+      "The 3-2-1-1-0 resilience model fixes that weak link: keep 3 copies of data, across 2 media types, 1 offsite, 1 immutable or air-gapped copy, and 0 errors during recovery tests.",
+      "Isolate backup console credentials completely from Active Directory and run scheduled restore drills\u2014because an untested backup is only a false sense of security."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#Ransomware",
+      "#RansomwareAwareness",
+      "#BlueTeam",
+      "#DFIR",
+      "#IncidentResponse",
+      "#InfoSec",
+      "#DataPrivacy",
+      "#DisasterRecovery",
+      "#CyberAwareness"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
