@@ -1,40 +1,6 @@
 {
   "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2026-12-19-osint-crtsh-passive-recon",
-    "date": "2026-12-19",
-    "slot": "afternoon_tech",
-    "domain": "OSINT",
-    "content_format": "Ethical hacking tutorials",
-    "hook": "Discover subdomains silently using public Certificate Transparency logs\u2014no active scanning needed.",
-    "paragraphs": [
-      "Before sending a single packet to an authorized target or your own organization's external perimeter, passive OSINT lets you map exposed hostnames directly from public Certificate Transparency (CT) logs.",
-      "Every trusted TLS certificate issued for a domain is recorded publicly, meaning a quick `curl` + `jq` query against `crt.sh` surfaces forgotten staging portals and legacy subdomains in seconds.",
-      "Use this technique strictly on owned assets or authorized bug bounty scopes\u2014and if you are a defender, monitor your own CT logs to decommission orphaned DNS entries."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#OSINT",
-      "#EthicalHacking",
-      "#BugBounty",
-      "#Recon",
-      "#PenetrationTesting",
-      "#InfoSec",
-      "#BlueTeam",
-      "#LinuxSecurity",
-      "#WebSecurity",
-      "#AttackSurface"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-19-ransomware-32110-backups",
     "date": "2026-12-19",
