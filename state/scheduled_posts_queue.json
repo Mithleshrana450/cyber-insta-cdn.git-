@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-20-onlyoffice-cve-2026-142119-kev",
+    "date": "2026-12-20",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "A CVSS 9.8 ONLYOFFICE zero-day (CVE-2026-142119) lets attackers run commands via ViewState flaws.",
+    "paragraphs": [
+      "CISA added ONLYOFFICE Workspace vulnerability CVE-2026-142119 (CVSS 9.8) to its Known Exploited Vulnerabilities catalog after zero-day exploitation targeted self-hosted collaboration servers.",
+      "The flaw stems from insufficient ViewState data authenticity validation on the authentication page in Linux deployments running on Mono, allowing unauthenticated remote attackers to execute arbitrary OS commands.",
+      "Upgrade ONLYOFFICE Workspace and Community Server to version 12.9.0 or higher immediately, enforce ViewState MAC validation, and audit web logs for pre-patch compromise."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CVE2026142119",
+      "#CISA",
+      "#ZeroDay",
+      "#ONLYOFFICE",
+      "#InfoSec",
+      "#LinuxSecurity",
+      "#BlueTeam",
+      "#VulnerabilityManagement",
+      "#WebSecurity",
+      "#SOC"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-20-linux-cron-systemd-persistence",
+    "date": "2026-12-20",
+    "slot": "afternoon_tech",
+    "domain": "Linux & Kali Linux",
+    "content_format": "Linux and Kali Linux tips",
+    "hook": "Triaging a suspicious Linux host? Check these cron and systemd timer locations first.",
+    "paragraphs": [
+      "Scheduled tasks are one of the simplest ways attackers maintain persistence on compromised Linux machines, hiding malicious scripts inside user crontabs or custom systemd timers.",
+      "During authorized lab triage or incident response, quickly listing `/etc/cron*` directories alongside `systemctl list-timers --all` surfaces unexpected recurring commands in seconds.",
+      "Always inspect any script referenced in `/tmp` or `/dev/shm`, verify file hashes against known baselines, and harden permissions on `/etc/systemd/system/`."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#LinuxSecurity",
+      "#KaliLinux",
+      "#DFIR",
+      "#BlueTeam",
+      "#SysAdmin",
+      "#IncidentResponse",
+      "#ThreatHunting",
+      "#InfoSec",
+      "#EthicalHacking",
+      "#SOC"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-20-social-engineering-pretext-myths",
+    "date": "2026-12-20",
+    "slot": "evening_career",
+    "domain": "Social Engineering Attacks",
+    "content_format": "Common hacking myths vs reality",
+    "hook": "Think only beginners fall for phishing? Helpdesk pretexts trick experienced engineers too.",
+    "paragraphs": [
+      "A common myth is that technical teams never fall for social engineering. In reality, tailored IT helpdesk pretexts and urgent on-call calls bypass skepticism when people are tired or rushed.",
+      "Another misconception is that enabling any MFA guarantees safety. Push-prompt bombing and Adversary-in-the-Middle token theft routinely defeat weak approve/deny prompts.",
+      "Protect your team by denying unexpected MFA pushes immediately, migrating to FIDO2 passkeys, and verifying every IT request through an official ticket."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#SocialEngineering",
+      "#CyberAwareness",
+      "#Phishing",
+      "#InfoSec",
+      "#OnlineSafety",
+      "#MFA",
+      "#Passkeys",
+      "#BlueTeam",
+      "#SecurityAwareness"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
