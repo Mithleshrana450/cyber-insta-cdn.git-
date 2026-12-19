@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-19-ransomware-32110-backups",
-    "date": "2026-12-19",
-    "slot": "evening_career",
-    "domain": "Ransomware Awareness",
-    "content_format": "Educational carousel posts",
-    "hook": "Ransomware crews hunt your backups before encrypting servers. Here is how 3-2-1-1-0 stops them.",
-    "paragraphs": [
-      "Modern ransomware gangs rarely encrypt endpoints first. Once inside a network, they target backup consoles, network storage shares, and Windows Volume Shadow Copies so victims cannot recover cleanly.",
-      "The 3-2-1-1-0 resilience model fixes that weak link: keep 3 copies of data, across 2 media types, 1 offsite, 1 immutable or air-gapped copy, and 0 errors during recovery tests.",
-      "Isolate backup console credentials completely from Active Directory and run scheduled restore drills\u2014because an untested backup is only a false sense of security."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#Ransomware",
-      "#RansomwareAwareness",
-      "#BlueTeam",
-      "#DFIR",
-      "#IncidentResponse",
-      "#InfoSec",
-      "#DataPrivacy",
-      "#DisasterRecovery",
-      "#CyberAwareness"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }

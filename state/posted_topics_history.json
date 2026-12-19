@@ -174,5 +174,13 @@
     "media_id": "17958923943345892",
     "domain": "OSINT",
     "content_format": "Ethical hacking tutorials"
+  },
+  {
+    "topic_id": "2026-12-19-ransomware-32110-backups",
+    "date": "2026-12-19",
+    "slot": "evening_career",
+    "media_id": "18145951549615730",
+    "domain": "Ransomware Awareness",
+    "content_format": "Educational carousel posts"
   }
 ]
