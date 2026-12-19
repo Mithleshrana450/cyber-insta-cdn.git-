@@ -158,5 +158,13 @@
     "media_id": "18663054967047681",
     "domain": "AI-powered Cybersecurity",
     "content_format": "Cybersecurity awareness tips"
+  },
+  {
+    "topic_id": "2026-12-19-mitel-micollab-8-kev-flaws",
+    "date": "2026-12-19",
+    "slot": "morning_news",
+    "media_id": "18404270827203527",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]

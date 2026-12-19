@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-19-mitel-micollab-8-kev-flaws",
-    "date": "2026-12-19",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "CISA just added 8 actively exploited Mitel MiCollab flaws\u2014including a CVSS 9.9 upload bug\u2014to KEV.",
-    "paragraphs": [
-      "On December 18, 2026, CISA added 8 Mitel MiCollab Audio, Web, and Video Conferencing vulnerabilities to its Known Exploited Vulnerabilities catalog following active in-the-wild exploitation detailed in Mitel advisory MISA-2026-0015.",
-      "The batch includes unrestricted file upload flaw CVE-2026-146868 (CVSS 9.9), multiple OS command injection bugs such as CVE-2026-146859 and CVE-2026-146888, and hard-coded credentials under CVE-2026-146879.",
-      "Patch exposed MiCollab servers immediately, restrict AWV administrative portals off the public internet, and conduct forensic log reviews for suspicious file uploads or unauthorized accounts."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CISA",
-      "#CVE2026146868",
-      "#Mitel",
-      "#InfoSec",
-      "#BlueTeam",
-      "#ThreatIntelligence",
-      "#VulnerabilityManagement",
-      "#NetworkSecurity",
-      "#SOC",
-      "#IncidentResponse"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-19/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-19-osint-crtsh-passive-recon",
     "date": "2026-12-19",
