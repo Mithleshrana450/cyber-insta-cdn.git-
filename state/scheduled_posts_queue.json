@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-20-onlyoffice-cve-2026-142119-kev",
-    "date": "2026-12-20",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "A CVSS 9.8 ONLYOFFICE zero-day (CVE-2026-142119) lets attackers run commands via ViewState flaws.",
-    "paragraphs": [
-      "CISA added ONLYOFFICE Workspace vulnerability CVE-2026-142119 (CVSS 9.8) to its Known Exploited Vulnerabilities catalog after zero-day exploitation targeted self-hosted collaboration servers.",
-      "The flaw stems from insufficient ViewState data authenticity validation on the authentication page in Linux deployments running on Mono, allowing unauthenticated remote attackers to execute arbitrary OS commands.",
-      "Upgrade ONLYOFFICE Workspace and Community Server to version 12.9.0 or higher immediately, enforce ViewState MAC validation, and audit web logs for pre-patch compromise."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CVE2026142119",
-      "#CISA",
-      "#ZeroDay",
-      "#ONLYOFFICE",
-      "#InfoSec",
-      "#LinuxSecurity",
-      "#BlueTeam",
-      "#VulnerabilityManagement",
-      "#WebSecurity",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-20-linux-cron-systemd-persistence",
     "date": "2026-12-20",

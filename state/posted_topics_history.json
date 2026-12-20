@@ -182,5 +182,13 @@
     "media_id": "18145951549615730",
     "domain": "Ransomware Awareness",
     "content_format": "Educational carousel posts"
+  },
+  {
+    "topic_id": "2026-12-20-onlyoffice-cve-2026-142119-kev",
+    "date": "2026-12-20",
+    "slot": "morning_news",
+    "media_id": "18079588280762495",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]
