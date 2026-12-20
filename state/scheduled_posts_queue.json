@@ -1,40 +1,6 @@
 {
   "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2026-12-20-linux-cron-systemd-persistence",
-    "date": "2026-12-20",
-    "slot": "afternoon_tech",
-    "domain": "Linux & Kali Linux",
-    "content_format": "Linux and Kali Linux tips",
-    "hook": "Triaging a suspicious Linux host? Check these cron and systemd timer locations first.",
-    "paragraphs": [
-      "Scheduled tasks are one of the simplest ways attackers maintain persistence on compromised Linux machines, hiding malicious scripts inside user crontabs or custom systemd timers.",
-      "During authorized lab triage or incident response, quickly listing `/etc/cron*` directories alongside `systemctl list-timers --all` surfaces unexpected recurring commands in seconds.",
-      "Always inspect any script referenced in `/tmp` or `/dev/shm`, verify file hashes against known baselines, and harden permissions on `/etc/systemd/system/`."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#LinuxSecurity",
-      "#KaliLinux",
-      "#DFIR",
-      "#BlueTeam",
-      "#SysAdmin",
-      "#IncidentResponse",
-      "#ThreatHunting",
-      "#InfoSec",
-      "#EthicalHacking",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-20-social-engineering-pretext-myths",
     "date": "2026-12-20",

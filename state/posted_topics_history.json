@@ -190,5 +190,13 @@
     "media_id": "18079588280762495",
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Cybersecurity news and threat alerts"
+  },
+  {
+    "topic_id": "2026-12-20-linux-cron-systemd-persistence",
+    "date": "2026-12-20",
+    "slot": "afternoon_tech",
+    "media_id": "18123285803051419",
+    "domain": "Linux & Kali Linux",
+    "content_format": "Linux and Kali Linux tips"
   }
 ]
