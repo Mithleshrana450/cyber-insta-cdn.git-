@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-20-social-engineering-pretext-myths",
-    "date": "2026-12-20",
-    "slot": "evening_career",
-    "domain": "Social Engineering Attacks",
-    "content_format": "Common hacking myths vs reality",
-    "hook": "Think only beginners fall for phishing? Helpdesk pretexts trick experienced engineers too.",
-    "paragraphs": [
-      "A common myth is that technical teams never fall for social engineering. In reality, tailored IT helpdesk pretexts and urgent on-call calls bypass skepticism when people are tired or rushed.",
-      "Another misconception is that enabling any MFA guarantees safety. Push-prompt bombing and Adversary-in-the-Middle token theft routinely defeat weak approve/deny prompts.",
-      "Protect your team by denying unexpected MFA pushes immediately, migrating to FIDO2 passkeys, and verifying every IT request through an official ticket."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#SocialEngineering",
-      "#CyberAwareness",
-      "#Phishing",
-      "#InfoSec",
-      "#OnlineSafety",
-      "#MFA",
-      "#Passkeys",
-      "#BlueTeam",
-      "#SecurityAwareness"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-20/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }

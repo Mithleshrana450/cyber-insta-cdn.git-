@@ -198,5 +198,13 @@
     "media_id": "18123285803051419",
     "domain": "Linux & Kali Linux",
     "content_format": "Linux and Kali Linux tips"
+  },
+  {
+    "topic_id": "2026-12-20-social-engineering-pretext-myths",
+    "date": "2026-12-20",
+    "slot": "evening_career",
+    "media_id": "18512308312099348",
+    "domain": "Social Engineering Attacks",
+    "content_format": "Common hacking myths vs reality"
   }
 ]
