@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-21-barracuda-esg-cve-2026-151754",
-    "date": "2026-12-21",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "Barracuda ESG faces active OS command injection attacks (CVE-2026-151754) with CISA triage orders.",
-    "paragraphs": [
-      "CISA added Barracuda Email Security Gateway (ESG) flaw CVE-2026-151754 to its Known Exploited Vulnerabilities catalog on December 17, 2026, setting an urgent December 20 deadline under Binding Operational Directive 26-04.",
-      "The vulnerability is an unauthenticated OS command injection bug inside a web interface component, allowing remote attackers to execute arbitrary operating system commands directly on exposed gateways.",
-      "Apply Barracuda updates immediately, restrict administrative web interfaces off public networks, and perform forensic triage for pre-patch persistence or compromised mail keys."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CISA",
-      "#CVE2026151754",
-      "#Barracuda",
-      "#EmailSecurity",
-      "#InfoSec",
-      "#BlueTeam",
-      "#ThreatIntelligence",
-      "#VulnerabilityManagement",
-      "#NetworkSecurity",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-21-tls-13-handshake-hsts-basics",
     "date": "2026-12-21",

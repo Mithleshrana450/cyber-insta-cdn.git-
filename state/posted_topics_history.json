@@ -206,5 +206,13 @@
     "media_id": "18512308312099348",
     "domain": "Social Engineering Attacks",
     "content_format": "Common hacking myths vs reality"
+  },
+  {
+    "topic_id": "2026-12-21-barracuda-esg-cve-2026-151754",
+    "date": "2026-12-21",
+    "slot": "morning_news",
+    "media_id": "18134705575892771",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]
