@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-21-browser-privacy-hardening-tips",
-    "date": "2026-12-21",
-    "slot": "evening_career",
-    "domain": "Data Privacy & Online Safety",
-    "content_format": "Cybersecurity awareness tips",
-    "hook": "Your browser holds active sessions, cookies, and browsing history. Lock down these 4 settings today.",
-    "paragraphs": [
-      "Modern browsers are a prime target for session hijacking and invasive tracking because they hold authenticated cookies, saved forms, and third-party extensions with broad page permissions.",
-      "Trimming unnecessary extensions, enabling HTTPS-Only Mode alongside DNS over HTTPS (DoH), and blocking third-party cookies sharply cuts everyday tracking and network snooping.",
-      "Separate sensitive banking or work accounts into dedicated browser profiles and store credentials in a dedicated encrypted password manager instead of unhardened defaults."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#DataPrivacy",
-      "#OnlineSafety",
-      "#CyberAwareness",
-      "#InfoSec",
-      "#PrivacyMatters",
-      "#BrowserSecurity",
-      "#PasswordSecurity",
-      "#SecurityAwareness",
-      "#DigitalSafety"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
