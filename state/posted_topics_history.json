@@ -214,5 +214,13 @@
     "media_id": "18134705575892771",
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Cybersecurity news and threat alerts"
+  },
+  {
+    "topic_id": "2026-12-21-tls-13-handshake-hsts-basics",
+    "date": "2026-12-21",
+    "slot": "afternoon_tech",
+    "media_id": "17988931988898228",
+    "domain": "Information Security",
+    "content_format": "Beginner-friendly technical explainers"
   }
 ]

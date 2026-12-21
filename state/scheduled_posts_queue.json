@@ -1,40 +1,6 @@
 {
   "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2026-12-21-tls-13-handshake-hsts-basics",
-    "date": "2026-12-21",
-    "slot": "afternoon_tech",
-    "domain": "Information Security",
-    "content_format": "Beginner-friendly technical explainers",
-    "hook": "Ever wonder what happens in milliseconds before your browser sends a login password over HTTPS?",
-    "paragraphs": [
-      "Every secure web request starts with a TLS 1.3 handshake that verifies who you are talking to and negotiates a fresh encrypted session key before any credentials leave your device.",
-      "Using Elliptic Curve Diffie-Hellman Ephemeral (ECDHE) key exchange ensures Forward Secrecy\u2014meaning even if a server's long-term private key leaks later, past captured traffic stays unreadable.",
-      "When securing your own web apps, disable legacy TLS 1.0/1.1 protocols, redirect all HTTP traffic to HTTPS, and enable HTTP Strict Transport Security (HSTS) headers."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#InfoSec",
-      "#TLS",
-      "#HTTPS",
-      "#WebSecurity",
-      "#AppSec",
-      "#Cryptography",
-      "#NetworkSecurity",
-      "#BlueTeam",
-      "#DevSecOps",
-      "#SecureCoding"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-21-browser-privacy-hardening-tips",
     "date": "2026-12-21",
