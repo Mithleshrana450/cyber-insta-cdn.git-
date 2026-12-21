@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-21-barracuda-esg-cve-2026-151754",
+    "date": "2026-12-21",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "Barracuda ESG faces active OS command injection attacks (CVE-2026-151754) with CISA triage orders.",
+    "paragraphs": [
+      "CISA added Barracuda Email Security Gateway (ESG) flaw CVE-2026-151754 to its Known Exploited Vulnerabilities catalog on December 17, 2026, setting an urgent December 20 deadline under Binding Operational Directive 26-04.",
+      "The vulnerability is an unauthenticated OS command injection bug inside a web interface component, allowing remote attackers to execute arbitrary operating system commands directly on exposed gateways.",
+      "Apply Barracuda updates immediately, restrict administrative web interfaces off public networks, and perform forensic triage for pre-patch persistence or compromised mail keys."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CISA",
+      "#CVE2026151754",
+      "#Barracuda",
+      "#EmailSecurity",
+      "#InfoSec",
+      "#BlueTeam",
+      "#ThreatIntelligence",
+      "#VulnerabilityManagement",
+      "#NetworkSecurity",
+      "#SOC"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-21-tls-13-handshake-hsts-basics",
+    "date": "2026-12-21",
+    "slot": "afternoon_tech",
+    "domain": "Information Security",
+    "content_format": "Beginner-friendly technical explainers",
+    "hook": "Ever wonder what happens in milliseconds before your browser sends a login password over HTTPS?",
+    "paragraphs": [
+      "Every secure web request starts with a TLS 1.3 handshake that verifies who you are talking to and negotiates a fresh encrypted session key before any credentials leave your device.",
+      "Using Elliptic Curve Diffie-Hellman Ephemeral (ECDHE) key exchange ensures Forward Secrecy\u2014meaning even if a server's long-term private key leaks later, past captured traffic stays unreadable.",
+      "When securing your own web apps, disable legacy TLS 1.0/1.1 protocols, redirect all HTTP traffic to HTTPS, and enable HTTP Strict Transport Security (HSTS) headers."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#InfoSec",
+      "#TLS",
+      "#HTTPS",
+      "#WebSecurity",
+      "#AppSec",
+      "#Cryptography",
+      "#NetworkSecurity",
+      "#BlueTeam",
+      "#DevSecOps",
+      "#SecureCoding"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-21-browser-privacy-hardening-tips",
+    "date": "2026-12-21",
+    "slot": "evening_career",
+    "domain": "Data Privacy & Online Safety",
+    "content_format": "Cybersecurity awareness tips",
+    "hook": "Your browser holds active sessions, cookies, and browsing history. Lock down these 4 settings today.",
+    "paragraphs": [
+      "Modern browsers are a prime target for session hijacking and invasive tracking because they hold authenticated cookies, saved forms, and third-party extensions with broad page permissions.",
+      "Trimming unnecessary extensions, enabling HTTPS-Only Mode alongside DNS over HTTPS (DoH), and blocking third-party cookies sharply cuts everyday tracking and network snooping.",
+      "Separate sensitive banking or work accounts into dedicated browser profiles and store credentials in a dedicated encrypted password manager instead of unhardened defaults."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#DataPrivacy",
+      "#OnlineSafety",
+      "#CyberAwareness",
+      "#InfoSec",
+      "#PrivacyMatters",
+      "#BrowserSecurity",
+      "#PasswordSecurity",
+      "#SecurityAwareness",
+      "#DigitalSafety"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-21/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
