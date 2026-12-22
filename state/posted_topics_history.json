@@ -238,5 +238,13 @@
     "media_id": "18125797573983203",
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Cybersecurity news and threat alerts"
+  },
+  {
+    "topic_id": "2026-12-22-kali-linux-recon-cheat-sheet",
+    "date": "2026-12-22",
+    "slot": "afternoon_tech",
+    "media_id": "18195696574412335",
+    "domain": "Linux & Kali Linux",
+    "content_format": "Security tool introductions"
   }
 ]

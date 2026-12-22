@@ -1,40 +1,6 @@
 {
   "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2026-12-22-kali-linux-recon-cheat-sheet",
-    "date": "2026-12-22",
-    "slot": "afternoon_tech",
-    "domain": "Linux & Kali Linux",
-    "content_format": "Security tool introductions",
-    "hook": "Essential Kali Linux recon, scanning, and enumeration commands in one clean cheat sheet.",
-    "paragraphs": [
-      "Fast, methodical command-line workflows save hours inside authorized home labs and CTF challenges compared to clicking randomly through GUI tools.",
-      "This cheat sheet pairs clean host discovery (`nmap`, `dig`), web enumeration (`gobuster`, `nikto`), and local socket visibility (`ss`, `tcpdump`) with strict authorized-scope discipline.",
-      "Bookmark this 5-slide reference for your lab notes and always run active scans exclusively against systems you own or have written permission to test."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#KaliLinux",
-      "#LinuxSecurity",
-      "#EthicalHacking",
-      "#PenetrationTesting",
-      "#NetworkSecurity",
-      "#SecurityTools",
-      "#InfoSec",
-      "#BlueTeam",
-      "#BugBounty",
-      "#HomeLab"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-22-cyber-portfolio-4-labs-blueprint",
     "date": "2026-12-22",
