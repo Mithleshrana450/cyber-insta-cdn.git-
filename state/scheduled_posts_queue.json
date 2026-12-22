@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-22-cyber-portfolio-4-labs-blueprint",
-    "date": "2026-12-22",
-    "slot": "evening_career",
-    "domain": "Career Guidance in Cybersecurity",
-    "content_format": "Career and learning roadmaps",
-    "hook": "Certs alone do not prove hands-on skill. Build these 4 cyber labs to stand out in interviews.",
-    "paragraphs": [
-      "Hiring managers see hundreds of resumes listing identical entry-level certifications and tool names. What separates shortlisted candidates is verifiable proof that you can investigate, detect, and explain real security telemetry.",
-      "Building a small AD/SIEM detection lab, documenting PCAP forensics, writing a Python triage script, and publishing structured writeups demonstrates practical readiness immediately.",
-      "Keep every project reproducible on GitHub with clear architecture diagrams, remediation steps, and zero sensitive credentials."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CyberCareer",
-      "#InfoSecJobs",
-      "#SOCAnalyst",
-      "#BlueTeam",
-      "#EthicalHacking",
-      "#HomeLab",
-      "#DFIR",
-      "#InfoSec",
-      "#TechCareers"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }

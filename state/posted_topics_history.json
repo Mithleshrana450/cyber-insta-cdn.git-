@@ -246,5 +246,13 @@
     "media_id": "18195696574412335",
     "domain": "Linux & Kali Linux",
     "content_format": "Security tool introductions"
+  },
+  {
+    "topic_id": "2026-12-22-cyber-portfolio-4-labs-blueprint",
+    "date": "2026-12-22",
+    "slot": "evening_career",
+    "media_id": "18025030964776842",
+    "domain": "Career Guidance in Cybersecurity",
+    "content_format": "Career and learning roadmaps"
   }
 ]
