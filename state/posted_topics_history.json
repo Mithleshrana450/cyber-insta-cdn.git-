@@ -230,5 +230,13 @@
     "media_id": "17892033915625712",
     "domain": "Data Privacy & Online Safety",
     "content_format": "Cybersecurity awareness tips"
+  },
+  {
+    "topic_id": "2026-12-22-veeam-console-cve-2026-58072-58073",
+    "date": "2026-12-22",
+    "slot": "morning_news",
+    "media_id": "18125797573983203",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]

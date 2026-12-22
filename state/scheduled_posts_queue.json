@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-22-veeam-console-cve-2026-58072-58073",
-    "date": "2026-12-22",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "CISA flagged active attacks on Veeam Service Provider Console (CVE-2026-58072 & 58073). Patch fast.",
-    "paragraphs": [
-      "CISA added critical Veeam Service Provider Console vulnerabilities CVE-2026-58072 (path traversal) and CVE-2026-58073 (authentication bypass) to its Known Exploited Vulnerabilities catalog following active exploitation.",
-      "Unauthenticated attackers exploiting alternate-path authentication bypass flaws can impersonate managed agents, harvest credentials, and pivot directly into enterprise backup infrastructure before ransomware deployment.",
-      "Apply Veeam's cumulative Service Provider Console patches immediately, isolate management consoles behind VPN or IP allowlists, and audit backup agent logs for unauthorized sessions."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CISA",
-      "#Veeam",
-      "#CVE202658072",
-      "#CVE202658073",
-      "#Ransomware",
-      "#BlueTeam",
-      "#InfoSec",
-      "#ThreatIntelligence",
-      "#VulnerabilityManagement",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-22/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-22-kali-linux-recon-cheat-sheet",
     "date": "2026-12-22",
