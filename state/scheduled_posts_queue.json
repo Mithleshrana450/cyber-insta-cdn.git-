@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-23-servicenow-cve-2026-138442-kev",
+    "date": "2026-12-23",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "CISA added ServiceNow unsafe-reflection RCE (CVE-2026-138442) to KEV with a Dec 25 deadline.",
+    "paragraphs": [
+      "On December 22, 2026, CISA added ServiceNow AI Platform vulnerability CVE-2026-138442 to its Known Exploited Vulnerabilities catalog after confirming active exploitation in the wild.",
+      "The flaw involves unsafe reflection that lets unauthenticated remote attackers bypass script sandbox protections and execute arbitrary code on vulnerable ServiceNow instances.",
+      "Apply ServiceNow's security updates ahead of CISA's December 25 BOD 26-04 deadline, audit mid-server tokens and privileged scripts, and run forensic log triage for pre-patch compromise."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CISA",
+      "#CVE2026138442",
+      "#ServiceNow",
+      "#InfoSec",
+      "#BlueTeam",
+      "#ThreatIntelligence",
+      "#AppSec",
+      "#VulnerabilityManagement",
+      "#SOC",
+      "#IncidentResponse"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-23-linux-ufw-auditd-hardening",
+    "date": "2026-12-23",
+    "slot": "afternoon_tech",
+    "domain": "Security Tools and Techniques",
+    "content_format": "Linux and Kali Linux tips",
+    "hook": "Lock down Linux hosts in minutes with default-deny ufw, auditd rules, and SSH hardening.",
+    "paragraphs": [
+      "Leaving default firewall and logging settings untouched on a fresh Linux server exposes unnecessary ports and leaves defenders blind when suspicious commands run.",
+      "Combining a default-deny `ufw` policy with `auditd` execution logging and key-only SSH (`PasswordAuthentication no`) drastically shrinks your attack surface in minutes.",
+      "Practice these defensive configurations in your home lab VM first\u2014and always test firewall lockouts with console access available."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#LinuxSecurity",
+      "#KaliLinux",
+      "#BlueTeam",
+      "#SysAdmin",
+      "#DFIR",
+      "#NetworkSecurity",
+      "#SecurityTools",
+      "#InfoSec",
+      "#SOC",
+      "#HomeLab"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-23-phishing-red-flags-quiz",
+    "date": "2026-12-23",
+    "slot": "evening_career",
+    "domain": "Phishing Attacks & Prevention",
+    "content_format": "Cybersecurity quizzes and challenges",
+    "hook": "Can you spot OAuth consent traps and QR phishing lures before clicking? Test these 4 clues.",
+    "paragraphs": [
+      "Modern phishing rarely asks you to download sketchy attachments anymore. Attackers now abuse malicious OAuth app permissions, QR codes that bypass email scanners, and lookalike SSO portals.",
+      "Knowing what happens behind the scenes\u2014like an OAuth app requesting `Mail.ReadWrite` without needing a password\u2014helps you catch subtle compromises immediately.",
+      "If you ever spot a suspicious login prompt, stop before approving MFA, inspect the exact registered domain and permission scope, and report it to your security team."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#Phishing",
+      "#CyberAwareness",
+      "#OnlineSafety",
+      "#SocialEngineering",
+      "#InfoSec",
+      "#OAuth",
+      "#MFA",
+      "#BlueTeam",
+      "#SecurityAwareness"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
