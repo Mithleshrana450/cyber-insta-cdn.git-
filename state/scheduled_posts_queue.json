@@ -1,40 +1,6 @@
 {
   "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2026-12-23-linux-ufw-auditd-hardening",
-    "date": "2026-12-23",
-    "slot": "afternoon_tech",
-    "domain": "Security Tools and Techniques",
-    "content_format": "Linux and Kali Linux tips",
-    "hook": "Lock down Linux hosts in minutes with default-deny ufw, auditd rules, and SSH hardening.",
-    "paragraphs": [
-      "Leaving default firewall and logging settings untouched on a fresh Linux server exposes unnecessary ports and leaves defenders blind when suspicious commands run.",
-      "Combining a default-deny `ufw` policy with `auditd` execution logging and key-only SSH (`PasswordAuthentication no`) drastically shrinks your attack surface in minutes.",
-      "Practice these defensive configurations in your home lab VM first\u2014and always test firewall lockouts with console access available."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#LinuxSecurity",
-      "#KaliLinux",
-      "#BlueTeam",
-      "#SysAdmin",
-      "#DFIR",
-      "#NetworkSecurity",
-      "#SecurityTools",
-      "#InfoSec",
-      "#SOC",
-      "#HomeLab"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-23-phishing-red-flags-quiz",
     "date": "2026-12-23",
