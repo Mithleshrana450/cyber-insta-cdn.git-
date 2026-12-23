@@ -254,5 +254,13 @@
     "media_id": "18025030964776842",
     "domain": "Career Guidance in Cybersecurity",
     "content_format": "Career and learning roadmaps"
+  },
+  {
+    "topic_id": "2026-12-23-servicenow-cve-2026-138442-kev",
+    "date": "2026-12-23",
+    "slot": "morning_news",
+    "media_id": "17924615868542569",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]

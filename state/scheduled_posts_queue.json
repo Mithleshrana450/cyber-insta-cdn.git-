@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-23-servicenow-cve-2026-138442-kev",
-    "date": "2026-12-23",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "CISA added ServiceNow unsafe-reflection RCE (CVE-2026-138442) to KEV with a Dec 25 deadline.",
-    "paragraphs": [
-      "On December 22, 2026, CISA added ServiceNow AI Platform vulnerability CVE-2026-138442 to its Known Exploited Vulnerabilities catalog after confirming active exploitation in the wild.",
-      "The flaw involves unsafe reflection that lets unauthenticated remote attackers bypass script sandbox protections and execute arbitrary code on vulnerable ServiceNow instances.",
-      "Apply ServiceNow's security updates ahead of CISA's December 25 BOD 26-04 deadline, audit mid-server tokens and privileged scripts, and run forensic log triage for pre-patch compromise."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CISA",
-      "#CVE2026138442",
-      "#ServiceNow",
-      "#InfoSec",
-      "#BlueTeam",
-      "#ThreatIntelligence",
-      "#AppSec",
-      "#VulnerabilityManagement",
-      "#SOC",
-      "#IncidentResponse"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-23-linux-ufw-auditd-hardening",
     "date": "2026-12-23",
