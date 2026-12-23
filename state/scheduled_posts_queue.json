@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-23-phishing-red-flags-quiz",
-    "date": "2026-12-23",
-    "slot": "evening_career",
-    "domain": "Phishing Attacks & Prevention",
-    "content_format": "Cybersecurity quizzes and challenges",
-    "hook": "Can you spot OAuth consent traps and QR phishing lures before clicking? Test these 4 clues.",
-    "paragraphs": [
-      "Modern phishing rarely asks you to download sketchy attachments anymore. Attackers now abuse malicious OAuth app permissions, QR codes that bypass email scanners, and lookalike SSO portals.",
-      "Knowing what happens behind the scenes\u2014like an OAuth app requesting `Mail.ReadWrite` without needing a password\u2014helps you catch subtle compromises immediately.",
-      "If you ever spot a suspicious login prompt, stop before approving MFA, inspect the exact registered domain and permission scope, and report it to your security team."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#Phishing",
-      "#CyberAwareness",
-      "#OnlineSafety",
-      "#SocialEngineering",
-      "#InfoSec",
-      "#OAuth",
-      "#MFA",
-      "#BlueTeam",
-      "#SecurityAwareness"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-23/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }

@@ -270,5 +270,13 @@
     "media_id": "18203056303399401",
     "domain": "Security Tools and Techniques",
     "content_format": "Linux and Kali Linux tips"
+  },
+  {
+    "topic_id": "2026-12-23-phishing-red-flags-quiz",
+    "date": "2026-12-23",
+    "slot": "evening_career",
+    "media_id": "18160157494536318",
+    "domain": "Phishing Attacks & Prevention",
+    "content_format": "Cybersecurity quizzes and challenges"
   }
 ]
