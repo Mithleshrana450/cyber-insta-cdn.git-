@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-24-cisa-kev-catdv-movabletype",
+    "date": "2026-12-24",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "CISA flagged active SQLi in CatDV Server (CVE-2026-156442) and Movable Type API leaks.",
+    "paragraphs": [
+      "On December 23, 2026, CISA added CatDV Server SQL injection (CVE-2026-156442) and Six Apart Movable Type Data API discrepancy (CVE-2026-144980) to its Known Exploited Vulnerabilities catalog.",
+      "Both vulnerabilities carry active real-world exploitation evidence\u2014combining SQL injection risk on CatDV media servers with unauthenticated information harvesting via Movable Type list endpoints.",
+      "Patch affected servers ahead of CISA's December 26 BOD 26-04 deadline, restrict administrative and API endpoints off the public internet, and review logs for unauthorized account changes."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CISA",
+      "#CVE2026156442",
+      "#CVE2026144980",
+      "#SQLInjection",
+      "#APISecurity",
+      "#InfoSec",
+      "#BlueTeam",
+      "#ThreatIntelligence",
+      "#VulnerabilityManagement",
+      "#SOC"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-24-python-hashlib-hmac-security",
+    "date": "2026-12-24",
+    "slot": "afternoon_tech",
+    "domain": "Python for Cybersecurity",
+    "content_format": "Beginner-friendly technical explainers",
+    "hook": "Verify file integrity and webhook HMACs safely using Python's built-in hashlib and hmac.",
+    "paragraphs": [
+      "Security scripts often verify malware sample hashes, check software downloads, or validate incoming webhook signatures\u2014and Python's standard library handles all three cleanly without extra packages.",
+      "Always stream large files through `hashlib.file_digest` with SHA-256 instead of legacy MD5, and compare HMAC signatures with `hmac.compare_digest` to prevent subtle timing side-channel leaks.",
+      "Never roll custom cryptographic algorithms or use plain SHA-256 for user passwords\u2014use dedicated salted password hashers like Argon2."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#PythonForSecurity",
+      "#AppSec",
+      "#SecureCoding",
+      "#Cryptography",
+      "#InfoSec",
+      "#DevSecOps",
+      "#BlueTeam",
+      "#Python",
+      "#DFIR",
+      "#EthicalHacking"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-24-github-secret-leak-prevention",
+    "date": "2026-12-24",
+    "slot": "evening_career",
+    "domain": "Cybersecurity Awareness",
+    "content_format": "Real-world attack case studies",
+    "hook": "Bots scan public Git commits in seconds. Keep API keys and .env files out of Git forever.",
+    "paragraphs": [
+      "Every day, automated bots monitor public GitHub events in real time, harvesting accidentally committed AWS keys, Meta tokens, and `.env` files within seconds of a `git push`.",
+      "Deleting a secret in a follow-up commit is not enough\u2014because the credential remains permanently visible inside your repository's commit history.",
+      "Prevent leaks proactively with strict `.gitignore` rules and pre-commit secret scanners like `gitleaks`, and if a key ever touches Git, revoke and rotate it immediately."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#DevSecOps",
+      "#AppSec",
+      "#GitHub",
+      "#CyberAwareness",
+      "#InfoSec",
+      "#CloudSecurity",
+      "#OnlineSafety",
+      "#SecureCoding",
+      "#BlueTeam"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
