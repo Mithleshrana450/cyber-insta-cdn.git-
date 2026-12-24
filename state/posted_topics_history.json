@@ -278,5 +278,13 @@
     "media_id": "18160157494536318",
     "domain": "Phishing Attacks & Prevention",
     "content_format": "Cybersecurity quizzes and challenges"
+  },
+  {
+    "topic_id": "2026-12-24-python-hashlib-hmac-security",
+    "date": "2026-12-24",
+    "slot": "afternoon_tech",
+    "media_id": "18125970346988337",
+    "domain": "Python for Cybersecurity",
+    "content_format": "Beginner-friendly technical explainers"
   }
 ]

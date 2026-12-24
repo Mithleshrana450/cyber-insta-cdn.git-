@@ -34,41 +34,7 @@
     ],
     "status": "queued"
   },
-  "afternoon_tech": {
-    "topic_id": "2026-12-24-python-hashlib-hmac-security",
-    "date": "2026-12-24",
-    "slot": "afternoon_tech",
-    "domain": "Python for Cybersecurity",
-    "content_format": "Beginner-friendly technical explainers",
-    "hook": "Verify file integrity and webhook HMACs safely using Python's built-in hashlib and hmac.",
-    "paragraphs": [
-      "Security scripts often verify malware sample hashes, check software downloads, or validate incoming webhook signatures\u2014and Python's standard library handles all three cleanly without extra packages.",
-      "Always stream large files through `hashlib.file_digest` with SHA-256 instead of legacy MD5, and compare HMAC signatures with `hmac.compare_digest` to prevent subtle timing side-channel leaks.",
-      "Never roll custom cryptographic algorithms or use plain SHA-256 for user passwords\u2014use dedicated salted password hashers like Argon2."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#PythonForSecurity",
-      "#AppSec",
-      "#SecureCoding",
-      "#Cryptography",
-      "#InfoSec",
-      "#DevSecOps",
-      "#BlueTeam",
-      "#Python",
-      "#DFIR",
-      "#EthicalHacking"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-24-github-secret-leak-prevention",
     "date": "2026-12-24",
