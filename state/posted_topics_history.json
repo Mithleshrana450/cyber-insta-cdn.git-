@@ -286,5 +286,13 @@
     "media_id": "18125970346988337",
     "domain": "Python for Cybersecurity",
     "content_format": "Beginner-friendly technical explainers"
+  },
+  {
+    "topic_id": "2026-12-24-github-secret-leak-prevention",
+    "date": "2026-12-24",
+    "slot": "evening_career",
+    "media_id": "18424706842081323",
+    "domain": "Cybersecurity Awareness",
+    "content_format": "Real-world attack case studies"
   }
 ]

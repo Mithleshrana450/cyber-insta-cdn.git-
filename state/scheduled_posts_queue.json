@@ -35,38 +35,5 @@
     "status": "queued"
   },
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-24-github-secret-leak-prevention",
-    "date": "2026-12-24",
-    "slot": "evening_career",
-    "domain": "Cybersecurity Awareness",
-    "content_format": "Real-world attack case studies",
-    "hook": "Bots scan public Git commits in seconds. Keep API keys and .env files out of Git forever.",
-    "paragraphs": [
-      "Every day, automated bots monitor public GitHub events in real time, harvesting accidentally committed AWS keys, Meta tokens, and `.env` files within seconds of a `git push`.",
-      "Deleting a secret in a follow-up commit is not enough\u2014because the credential remains permanently visible inside your repository's commit history.",
-      "Prevent leaks proactively with strict `.gitignore` rules and pre-commit secret scanners like `gitleaks`, and if a key ever touches Git, revoke and rotate it immediately."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#DevSecOps",
-      "#AppSec",
-      "#GitHub",
-      "#CyberAwareness",
-      "#InfoSec",
-      "#CloudSecurity",
-      "#OnlineSafety",
-      "#SecureCoding",
-      "#BlueTeam"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
