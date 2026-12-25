@@ -34,41 +34,7 @@
     ],
     "status": "queued"
   },
-  "afternoon_tech": {
-    "topic_id": "2026-12-26-http-security-headers-cheat-sheet",
-    "date": "2026-12-26",
-    "slot": "afternoon_tech",
-    "domain": "Web Application Security",
-    "content_format": "Educational carousel posts",
-    "hook": "Stop XSS, clickjacking, and MIME sniffing at the browser edge with 4 HTTP headers.",
-    "paragraphs": [
-      "Even cleanly coded web applications gain huge defense-in-depth from strict HTTP security response headers that instruct modern browsers how to lock down scripts, frames, and connections.",
-      "Deploying `Content-Security-Policy`, `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, and `frame-ancestors 'none'` neutralizes whole classes of client-side attacks.",
-      "Test these headers inside your local lab with `curl -I` before deploying to production so nothing breaks legitimate assets."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#WebSecurity",
-      "#AppSec",
-      "#OWASP",
-      "#DevSecOps",
-      "#SecureCoding",
-      "#InfoSec",
-      "#BugBounty",
-      "#EthicalHacking",
-      "#BlueTeam",
-      "#HTTPS"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-26-password-entropy-length-facts",
     "date": "2026-12-26",
