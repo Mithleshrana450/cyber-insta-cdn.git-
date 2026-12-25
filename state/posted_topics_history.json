@@ -294,5 +294,13 @@
     "media_id": "18424706842081323",
     "domain": "Cybersecurity Awareness",
     "content_format": "Real-world attack case studies"
+  },
+  {
+    "topic_id": "2026-12-24-cisa-kev-catdv-movabletype",
+    "date": "2026-12-24",
+    "slot": "morning_news",
+    "media_id": "18138237370665829",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]

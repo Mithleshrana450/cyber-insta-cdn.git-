@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-24-cisa-kev-catdv-movabletype",
-    "date": "2026-12-24",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "CISA flagged active SQLi in CatDV Server (CVE-2026-156442) and Movable Type API leaks.",
-    "paragraphs": [
-      "On December 23, 2026, CISA added CatDV Server SQL injection (CVE-2026-156442) and Six Apart Movable Type Data API discrepancy (CVE-2026-144980) to its Known Exploited Vulnerabilities catalog.",
-      "Both vulnerabilities carry active real-world exploitation evidence\u2014combining SQL injection risk on CatDV media servers with unauthenticated information harvesting via Movable Type list endpoints.",
-      "Patch affected servers ahead of CISA's December 26 BOD 26-04 deadline, restrict administrative and API endpoints off the public internet, and review logs for unauthorized account changes."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CISA",
-      "#CVE2026156442",
-      "#CVE2026144980",
-      "#SQLInjection",
-      "#APISecurity",
-      "#InfoSec",
-      "#BlueTeam",
-      "#ThreatIntelligence",
-      "#VulnerabilityManagement",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-24/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": null,
   "evening_career": null
 }
