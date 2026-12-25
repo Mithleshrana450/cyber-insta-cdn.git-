@@ -310,5 +310,13 @@
     "media_id": "18028950326939729",
     "domain": "Web Application Security",
     "content_format": "Educational carousel posts"
+  },
+  {
+    "topic_id": "2026-12-26-password-entropy-length-facts",
+    "date": "2026-12-26",
+    "slot": "evening_career",
+    "media_id": "17996891748068917",
+    "domain": "Password Security & Authentication",
+    "content_format": "Interesting cybersecurity facts"
   }
 ]
