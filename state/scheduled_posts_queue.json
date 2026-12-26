@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-27-apache-mod-http2-cve-2026-137827",
+    "date": "2026-12-27",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "Critical Apache mod_http2 race bug (CVE-2026-137827) hits versions 2.4.17-2.4.71.",
+    "paragraphs": [
+      "The Apache Software Foundation patched a critical mod_http2 concurrency flaw tracked as CVE-2026-137827 affecting Apache HTTP Server releases from 2.4.17 through 2.4.71.",
+      "When HTTP/2 is active alongside client reverse DNS lookups such as HostnameLookups On or Require host, concurrent worker threads race over shared memory pools, risking crashes or remote code execution.",
+      "Upgrade production web servers to Apache HTTP Server 2.4.72 or later right away, or temporarily disable reverse DNS lookups and HTTP/2 if patching requires a change window."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#Apache",
+      "#CVE2026137827",
+      "#WebServerSecurity",
+      "#PatchTuesday",
+      "#InfoSec",
+      "#BlueTeam",
+      "#VulnerabilityManagement",
+      "#DevSecOps",
+      "#LinuxSecurity",
+      "#ThreatAlerts"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-27-owasp-ssrf-cloud-metadata-defense",
+    "date": "2026-12-27",
+    "slot": "afternoon_tech",
+    "domain": "OWASP Top 10",
+    "content_format": "Ethical hacking tutorials",
+    "hook": "One unvalidated URL parameter can expose cloud metadata and internal admin panels.",
+    "paragraphs": [
+      "Server-Side Request Forgery (SSRF) happens when a backend server fetches a user-supplied URL without verifying the destination host, letting attackers pivot from public endpoints into private internal networks.",
+      "In authorized cloud lab environments, defenders test whether image fetchers or webhooks can reach loopback addresses or link-local metadata endpoints like 169.254.169.254 to leak temporary IAM credentials.",
+      "Eliminate SSRF at the root by enforcing strict domain allowlists, resolving and blocking private IP CIDRs after DNS resolution, disabling HTTP redirects, and requiring IMDSv2 session tokens."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#OWASP",
+      "#SSRF",
+      "#AppSec",
+      "#CloudSecurity",
+      "#EthicalHacking",
+      "#WebSecurity",
+      "#BugBounty",
+      "#DevSecOps",
+      "#InfoSec",
+      "#PenetrationTesting"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-27-soc-analyst-interview-ports-triage",
+    "date": "2026-12-27",
+    "slot": "evening_career",
+    "domain": "Career Guidance in Cybersecurity",
+    "content_format": "Career and learning roadmaps",
+    "hook": "Ace your next SOC Tier-1 technical interview by mastering ports, logs, and triage.",
+    "paragraphs": [
+      "Breaking into your first SOC Tier-1 role rarely requires memorizing exotic zero-days\u2014interviewers test whether you know common network ports, core authentication logs, and how to triage a suspicious alert calmly.",
+      "Be ready to explain what a three-way TCP handshake proves, how DNS exfiltration looks in logs, and which Windows or Linux events distinguish normal admin activity from brute-force or lateral movement.",
+      "Practice walking through one real alert end-to-end before every interview: identify scope, gather evidence, validate true vs false positive, and explain clear containment steps."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#SOCAnalyst",
+      "#CyberCareers",
+      "#BlueTeam",
+      "#InfoSec",
+      "#TechCareers",
+      "#SecurityOperations",
+      "#SIEM",
+      "#CyberJobs",
+      "#IncidentResponse"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
