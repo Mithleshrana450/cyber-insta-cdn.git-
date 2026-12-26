@@ -318,5 +318,13 @@
     "media_id": "17996891748068917",
     "domain": "Password Security & Authentication",
     "content_format": "Interesting cybersecurity facts"
+  },
+  {
+    "topic_id": "2026-12-26-apple-ios-mobilebackup-cve-2026-145459",
+    "date": "2026-12-26",
+    "slot": "morning_news",
+    "media_id": "17953690710085229",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Real-world attack case studies"
   }
 ]

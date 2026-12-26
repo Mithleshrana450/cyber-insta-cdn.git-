@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-26-apple-ios-mobilebackup-cve-2026-145459",
-    "date": "2026-12-26",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Real-world attack case studies",
-    "hook": "CISA flagged an actively exploited Apple iOS MobileBackup SQLi bug (CVE-2026-145459).",
-    "paragraphs": [
-      "CISA added Apple iOS and iPadOS vulnerability CVE-2026-145459 to its Known Exploited Vulnerabilities catalog under BOD 26-04 after confirming real-world exploitation.",
-      "The flaw resides in the MobileBackup component, where processing a maliciously crafted SQLite database during backup operations triggers SQL injection and arbitrary code execution.",
-      "Update all managed and personal iPhones and iPads to patched OS releases immediately, enable Lockdown Mode for high-risk users, and enforce MDM compliance checks."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CISA",
-      "#CVE2026145459",
-      "#AppleSecurity",
-      "#iOSSecurity",
-      "#MobileSecurity",
-      "#SQLInjection",
-      "#InfoSec",
-      "#BlueTeam",
-      "#ThreatIntelligence",
-      "#SOC"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-26/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": null,
   "evening_career": null
 }
