@@ -334,5 +334,13 @@
     "media_id": "18179285881459966",
     "domain": "OWASP Top 10",
     "content_format": "Ethical hacking tutorials"
+  },
+  {
+    "topic_id": "2026-12-27-soc-analyst-interview-ports-triage",
+    "date": "2026-12-27",
+    "slot": "evening_career",
+    "media_id": "18187434505428723",
+    "domain": "Career Guidance in Cybersecurity",
+    "content_format": "Career and learning roadmaps"
   }
 ]

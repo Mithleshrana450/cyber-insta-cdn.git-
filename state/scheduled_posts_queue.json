@@ -35,38 +35,5 @@
     "status": "queued"
   },
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-27-soc-analyst-interview-ports-triage",
-    "date": "2026-12-27",
-    "slot": "evening_career",
-    "domain": "Career Guidance in Cybersecurity",
-    "content_format": "Career and learning roadmaps",
-    "hook": "Ace your next SOC Tier-1 technical interview by mastering ports, logs, and triage.",
-    "paragraphs": [
-      "Breaking into your first SOC Tier-1 role rarely requires memorizing exotic zero-days\u2014interviewers test whether you know common network ports, core authentication logs, and how to triage a suspicious alert calmly.",
-      "Be ready to explain what a three-way TCP handshake proves, how DNS exfiltration looks in logs, and which Windows or Linux events distinguish normal admin activity from brute-force or lateral movement.",
-      "Practice walking through one real alert end-to-end before every interview: identify scope, gather evidence, validate true vs false positive, and explain clear containment steps."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#SOCAnalyst",
-      "#CyberCareers",
-      "#BlueTeam",
-      "#InfoSec",
-      "#TechCareers",
-      "#SecurityOperations",
-      "#SIEM",
-      "#CyberJobs",
-      "#IncidentResponse"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
