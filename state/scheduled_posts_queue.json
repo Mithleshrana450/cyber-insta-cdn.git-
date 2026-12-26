@@ -34,41 +34,7 @@
     ],
     "status": "queued"
   },
-  "afternoon_tech": {
-    "topic_id": "2026-12-27-owasp-ssrf-cloud-metadata-defense",
-    "date": "2026-12-27",
-    "slot": "afternoon_tech",
-    "domain": "OWASP Top 10",
-    "content_format": "Ethical hacking tutorials",
-    "hook": "One unvalidated URL parameter can expose cloud metadata and internal admin panels.",
-    "paragraphs": [
-      "Server-Side Request Forgery (SSRF) happens when a backend server fetches a user-supplied URL without verifying the destination host, letting attackers pivot from public endpoints into private internal networks.",
-      "In authorized cloud lab environments, defenders test whether image fetchers or webhooks can reach loopback addresses or link-local metadata endpoints like 169.254.169.254 to leak temporary IAM credentials.",
-      "Eliminate SSRF at the root by enforcing strict domain allowlists, resolving and blocking private IP CIDRs after DNS resolution, disabling HTTP redirects, and requiring IMDSv2 session tokens."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#OWASP",
-      "#SSRF",
-      "#AppSec",
-      "#CloudSecurity",
-      "#EthicalHacking",
-      "#WebSecurity",
-      "#BugBounty",
-      "#DevSecOps",
-      "#InfoSec",
-      "#PenetrationTesting"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-27-soc-analyst-interview-ports-triage",
     "date": "2026-12-27",

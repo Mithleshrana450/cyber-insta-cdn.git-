@@ -326,5 +326,13 @@
     "media_id": "17953690710085229",
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Real-world attack case studies"
+  },
+  {
+    "topic_id": "2026-12-27-owasp-ssrf-cloud-metadata-defense",
+    "date": "2026-12-27",
+    "slot": "afternoon_tech",
+    "media_id": "18179285881459966",
+    "domain": "OWASP Top 10",
+    "content_format": "Ethical hacking tutorials"
   }
 ]
