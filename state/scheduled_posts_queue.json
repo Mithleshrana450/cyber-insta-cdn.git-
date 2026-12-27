@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-27-apache-mod-http2-cve-2026-137827",
-    "date": "2026-12-27",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "Critical Apache mod_http2 race bug (CVE-2026-137827) hits versions 2.4.17-2.4.71.",
-    "paragraphs": [
-      "The Apache Software Foundation patched a critical mod_http2 concurrency flaw tracked as CVE-2026-137827 affecting Apache HTTP Server releases from 2.4.17 through 2.4.71.",
-      "When HTTP/2 is active alongside client reverse DNS lookups such as HostnameLookups On or Require host, concurrent worker threads race over shared memory pools, risking crashes or remote code execution.",
-      "Upgrade production web servers to Apache HTTP Server 2.4.72 or later right away, or temporarily disable reverse DNS lookups and HTTP/2 if patching requires a change window."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#Apache",
-      "#CVE2026137827",
-      "#WebServerSecurity",
-      "#PatchTuesday",
-      "#InfoSec",
-      "#BlueTeam",
-      "#VulnerabilityManagement",
-      "#DevSecOps",
-      "#LinuxSecurity",
-      "#ThreatAlerts"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-27/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": null,
   "evening_career": null
 }

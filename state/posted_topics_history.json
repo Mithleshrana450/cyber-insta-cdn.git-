@@ -342,5 +342,13 @@
     "media_id": "18187434505428723",
     "domain": "Career Guidance in Cybersecurity",
     "content_format": "Career and learning roadmaps"
+  },
+  {
+    "topic_id": "2026-12-27-apache-mod-http2-cve-2026-137827",
+    "date": "2026-12-27",
+    "slot": "morning_news",
+    "media_id": "18145573459534640",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]
