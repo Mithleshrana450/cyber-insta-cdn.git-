@@ -35,39 +35,5 @@
     "status": "queued"
   },
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-29-ai-prompt-injection-shadow-ai-tips",
-    "date": "2026-12-29",
-    "slot": "evening_career",
-    "domain": "AI-powered Cybersecurity",
-    "content_format": "Cybersecurity awareness tips",
-    "hook": "Hidden text in emails or docs can hijack AI assistants\u2014here is how to stay safe.",
-    "paragraphs": [
-      "As teams connect AI assistants to email, tickets, and codebases, indirect prompt injection lets malicious instructions hidden inside external documents steer the model into leaking data or running unintended tool actions.",
-      "Shadow AI habits\u2014like pasting customer records, API keys, or proprietary source code into unapproved consumer chatbots\u2014create quiet data exposure that bypasses corporate DLP controls.",
-      "Treat every untrusted document read by an AI agent as hostile input, require human approval before state-changing tool calls, and keep secrets strictly out of public prompts."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#AISecurity",
-      "#PromptInjection",
-      "#CyberAwareness",
-      "#AppSec",
-      "#InfoSec",
-      "#OWASP",
-      "#DataPrivacy",
-      "#LLM",
-      "#BlueTeam",
-      "#OnlineSafety"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }

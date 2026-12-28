@@ -358,5 +358,13 @@
     "media_id": "17928730980530378",
     "domain": "Linux & Kali Linux",
     "content_format": "Linux and Kali Linux tips"
+  },
+  {
+    "topic_id": "2026-12-29-ai-prompt-injection-shadow-ai-tips",
+    "date": "2026-12-29",
+    "slot": "evening_career",
+    "media_id": "17959989174038615",
+    "domain": "AI-powered Cybersecurity",
+    "content_format": "Cybersecurity awareness tips"
   }
 ]
