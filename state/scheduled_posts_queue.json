@@ -34,41 +34,7 @@
     ],
     "status": "queued"
   },
-  "afternoon_tech": {
-    "topic_id": "2026-12-29-ssh-ed25519-sshd-hardening",
-    "date": "2026-12-29",
-    "slot": "afternoon_tech",
-    "domain": "Linux & Kali Linux",
-    "content_format": "Linux and Kali Linux tips",
-    "hook": "Stop SSH brute-force noise cleanly by locking down sshd_config with Ed25519 keys.",
-    "paragraphs": [
-      "Leaving password logins and root SSH enabled on a Linux server invites nonstop automated credential stuffing within minutes of going online.",
-      "Switching your lab and production hosts to Ed25519 key pairs, disabling root login, restricting allowed users, and validating syntax with `sshd -t` before reloading locks down remote access cleanly.",
-      "Always verify your new key-based session in a second terminal window before disabling `PasswordAuthentication` so you never lock yourself out."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#LinuxSecurity",
-      "#SSH",
-      "#KaliLinux",
-      "#SysAdmin",
-      "#BlueTeam",
-      "#ServerHardening",
-      "#InfoSec",
-      "#DevSecOps",
-      "#EthicalHacking",
-      "#LinuxTips"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-29-ai-prompt-injection-shadow-ai-tips",
     "date": "2026-12-29",
