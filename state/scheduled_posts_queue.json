@@ -1,5 +1,107 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-29-trellix-hx-console-cve-2026-13403",
+    "date": "2026-12-29",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Real-world attack case studies",
+    "hook": "Why internet-exposed EDR consoles became a CVSS 10.0 entry point in Trellix HX attacks.",
+    "paragraphs": [
+      "European cybersecurity agencies and threat feeds warned in December 2026 that unauthenticated attackers are actively exploiting three critical vulnerabilities in Trellix HX endpoint security consoles, led by CVE-2026-13403 (CVSS 10.0).",
+      "Tracked alongside authentication bypass flaws CVE-2026-107105 and CVE-2026-107101, the chain abuses an SSRF bug in PDF generation, host-header bypasses, and content-directory uploads to gain upstream code execution.",
+      "Apply Trellix emergency security content hotfixes immediately, audit HX logs for unexpected uploads or host headers, and never expose EDR management consoles directly to the public internet."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#ThreatIntelligence",
+      "#CVE202613403",
+      "#EDR",
+      "#ZeroDay",
+      "#InfoSec",
+      "#BlueTeam",
+      "#SOC",
+      "#IncidentResponse",
+      "#NetworkSecurity",
+      "#EnterpriseSecurity"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-29-ssh-ed25519-sshd-hardening",
+    "date": "2026-12-29",
+    "slot": "afternoon_tech",
+    "domain": "Linux & Kali Linux",
+    "content_format": "Linux and Kali Linux tips",
+    "hook": "Stop SSH brute-force noise cleanly by locking down sshd_config with Ed25519 keys.",
+    "paragraphs": [
+      "Leaving password logins and root SSH enabled on a Linux server invites nonstop automated credential stuffing within minutes of going online.",
+      "Switching your lab and production hosts to Ed25519 key pairs, disabling root login, restricting allowed users, and validating syntax with `sshd -t` before reloading locks down remote access cleanly.",
+      "Always verify your new key-based session in a second terminal window before disabling `PasswordAuthentication` so you never lock yourself out."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#LinuxSecurity",
+      "#SSH",
+      "#KaliLinux",
+      "#SysAdmin",
+      "#BlueTeam",
+      "#ServerHardening",
+      "#InfoSec",
+      "#DevSecOps",
+      "#EthicalHacking",
+      "#LinuxTips"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-29-ai-prompt-injection-shadow-ai-tips",
+    "date": "2026-12-29",
+    "slot": "evening_career",
+    "domain": "AI-powered Cybersecurity",
+    "content_format": "Cybersecurity awareness tips",
+    "hook": "Hidden text in emails or docs can hijack AI assistants\u2014here is how to stay safe.",
+    "paragraphs": [
+      "As teams connect AI assistants to email, tickets, and codebases, indirect prompt injection lets malicious instructions hidden inside external documents steer the model into leaking data or running unintended tool actions.",
+      "Shadow AI habits\u2014like pasting customer records, API keys, or proprietary source code into unapproved consumer chatbots\u2014create quiet data exposure that bypasses corporate DLP controls.",
+      "Treat every untrusted document read by an AI agent as hostile input, require human approval before state-changing tool calls, and keep secrets strictly out of public prompts."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#AISecurity",
+      "#PromptInjection",
+      "#CyberAwareness",
+      "#AppSec",
+      "#InfoSec",
+      "#OWASP",
+      "#DataPrivacy",
+      "#LLM",
+      "#BlueTeam",
+      "#OnlineSafety"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
