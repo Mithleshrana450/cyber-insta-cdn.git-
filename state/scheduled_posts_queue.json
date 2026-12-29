@@ -1,40 +1,6 @@
 {
   "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2026-12-30-docker-container-hardening-flags",
-    "date": "2026-12-30",
-    "slot": "afternoon_tech",
-    "domain": "Security Tools and Techniques",
-    "content_format": "Security tool introductions",
-    "hook": "Stop running containers as root\u2014lock down Docker runtime risk with 4 CLI flags.",
-    "paragraphs": [
-      "Default container runs often inherit root privileges inside the namespace, keep unnecessary Linux kernel capabilities, and allow writable filesystems\u2014giving an application exploit far more room to move.",
-      "Adding least-privilege Docker runtime flags such as `--cap-drop=ALL`, `--read-only`, `--security-opt=no-new-privileges`, and an explicit non-root `--user` sharply shrinks container blast radius.",
-      "Pair runtime hardening with `trivy image` vulnerability scans and pinned image digests in your local lab CI pipeline before pushing containers anywhere."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#DockerSecurity",
-      "#DevSecOps",
-      "#ContainerSecurity",
-      "#LinuxSecurity",
-      "#BlueTeam",
-      "#AppSec",
-      "#InfoSec",
-      "#CloudSecurity",
-      "#SecurityTools",
-      "#SysAdmin"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2026-12-30-ransomware-containment-myths-reality",
     "date": "2026-12-30",

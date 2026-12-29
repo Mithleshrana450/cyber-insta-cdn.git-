@@ -374,5 +374,13 @@
     "media_id": "18138204871684058",
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Cybersecurity news and threat alerts"
+  },
+  {
+    "topic_id": "2026-12-30-docker-container-hardening-flags",
+    "date": "2026-12-30",
+    "slot": "afternoon_tech",
+    "media_id": "18076168949787548",
+    "domain": "Security Tools and Techniques",
+    "content_format": "Security tool introductions"
   }
 ]
