@@ -1,39 +1,106 @@
 {
   "morning_news": {
-    "topic_id": "2026-12-29-trellix-hx-console-cve-2026-13403",
-    "date": "2026-12-29",
+    "topic_id": "2026-12-30-halo2shell-halopsa-zero-day-rce",
+    "date": "2026-12-30",
     "slot": "morning_news",
     "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Real-world attack case studies",
-    "hook": "Why internet-exposed EDR consoles became a CVSS 10.0 entry point in Trellix HX attacks.",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "Halo2Shell zero-day RCE targets self-hosted HaloPSA servers used by MSPs.",
     "paragraphs": [
-      "European cybersecurity agencies and threat feeds warned in December 2026 that unauthenticated attackers are actively exploiting three critical vulnerabilities in Trellix HX endpoint security consoles, led by CVE-2026-13403 (CVSS 10.0).",
-      "Tracked alongside authentication bypass flaws CVE-2026-107105 and CVE-2026-107101, the chain abuses an SSRF bug in PDF generation, host-header bypasses, and content-directory uploads to gain upstream code execution.",
-      "Apply Trellix emergency security content hotfixes immediately, audit HX logs for unexpected uploads or host headers, and never expose EDR management consoles directly to the public internet."
+      "Security researchers and defenders warned on December 28-29, 2026, of active exploitation probes targeting self-hosted HaloPSA servers after public release of the Halo2Shell exploit chain.",
+      "Halo2Shell chains an API ticketing authentication bypass, arbitrary SQL lookups, admin API key creation, and password resets to gain Windows SYSTEM execution and pivot into connected client RMM and Microsoft 365 environments.",
+      "Admins running on-premises HaloPSA should take exposed servers offline, preserve VM snapshots and IIS logs, patch immediately to build 2.250.115 or newer, and rotate all stored secrets."
     ],
     "cta": "",
     "hashtags": [
       "#CyberSecurity",
-      "#ThreatIntelligence",
-      "#CVE202613403",
-      "#EDR",
+      "#Halo2Shell",
+      "#HaloPSA",
       "#ZeroDay",
+      "#MSPSecurity",
+      "#ThreatIntelligence",
       "#InfoSec",
       "#BlueTeam",
-      "#SOC",
       "#IncidentResponse",
-      "#NetworkSecurity",
-      "#EnterpriseSecurity"
+      "#SOC",
+      "#SupplyChainSecurity"
     ],
     "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-29/morning_news/slide_5.jpg"
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_5.jpg"
     ],
     "status": "queued"
   },
-  "afternoon_tech": null,
-  "evening_career": null
+  "afternoon_tech": {
+    "topic_id": "2026-12-30-docker-container-hardening-flags",
+    "date": "2026-12-30",
+    "slot": "afternoon_tech",
+    "domain": "Security Tools and Techniques",
+    "content_format": "Security tool introductions",
+    "hook": "Stop running containers as root\u2014lock down Docker runtime risk with 4 CLI flags.",
+    "paragraphs": [
+      "Default container runs often inherit root privileges inside the namespace, keep unnecessary Linux kernel capabilities, and allow writable filesystems\u2014giving an application exploit far more room to move.",
+      "Adding least-privilege Docker runtime flags such as `--cap-drop=ALL`, `--read-only`, `--security-opt=no-new-privileges`, and an explicit non-root `--user` sharply shrinks container blast radius.",
+      "Pair runtime hardening with `trivy image` vulnerability scans and pinned image digests in your local lab CI pipeline before pushing containers anywhere."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#DockerSecurity",
+      "#DevSecOps",
+      "#ContainerSecurity",
+      "#LinuxSecurity",
+      "#BlueTeam",
+      "#AppSec",
+      "#InfoSec",
+      "#CloudSecurity",
+      "#SecurityTools",
+      "#SysAdmin"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-30-ransomware-containment-myths-reality",
+    "date": "2026-12-30",
+    "slot": "evening_career",
+    "domain": "Ransomware Awareness",
+    "content_format": "Common hacking myths vs reality",
+    "hook": "Paying ransom or shutting down servers first? Check these 4 ransomware myths.",
+    "paragraphs": [
+      "During a live ransomware incident, panic-driven decisions\u2014like rebooting infected hosts immediately or trusting a ransom payment to make attackers vanish\u2014often erase volatile forensic clues and leave backdoors behind.",
+      "Effective response focuses on disconnecting network access without wiping memory, preserving persistence logs, blocking lateral movement paths like exposed RDP, and restoring cleanly from tested immutable backups.",
+      "Know the difference between comforting myths and incident response reality before an alert hits your team."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#Ransomware",
+      "#IncidentResponse",
+      "#CyberAwareness",
+      "#BlueTeam",
+      "#InfoSec",
+      "#SOC",
+      "#OnlineSafety",
+      "#DataProtection",
+      "#ThreatDefense"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
