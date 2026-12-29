@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-30-halo2shell-halopsa-zero-day-rce",
-    "date": "2026-12-30",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "Halo2Shell zero-day RCE targets self-hosted HaloPSA servers used by MSPs.",
-    "paragraphs": [
-      "Security researchers and defenders warned on December 28-29, 2026, of active exploitation probes targeting self-hosted HaloPSA servers after public release of the Halo2Shell exploit chain.",
-      "Halo2Shell chains an API ticketing authentication bypass, arbitrary SQL lookups, admin API key creation, and password resets to gain Windows SYSTEM execution and pivot into connected client RMM and Microsoft 365 environments.",
-      "Admins running on-premises HaloPSA should take exposed servers offline, preserve VM snapshots and IIS logs, patch immediately to build 2.250.115 or newer, and rotate all stored secrets."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#Halo2Shell",
-      "#HaloPSA",
-      "#ZeroDay",
-      "#MSPSecurity",
-      "#ThreatIntelligence",
-      "#InfoSec",
-      "#BlueTeam",
-      "#IncidentResponse",
-      "#SOC",
-      "#SupplyChainSecurity"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-30-docker-container-hardening-flags",
     "date": "2026-12-30",

@@ -366,5 +366,13 @@
     "media_id": "17959989174038615",
     "domain": "AI-powered Cybersecurity",
     "content_format": "Cybersecurity awareness tips"
+  },
+  {
+    "topic_id": "2026-12-30-halo2shell-halopsa-zero-day-rce",
+    "date": "2026-12-30",
+    "slot": "morning_news",
+    "media_id": "18138204871684058",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]
