@@ -382,5 +382,13 @@
     "media_id": "18076168949787548",
     "domain": "Security Tools and Techniques",
     "content_format": "Security tool introductions"
+  },
+  {
+    "topic_id": "2026-12-30-ransomware-containment-myths-reality",
+    "date": "2026-12-30",
+    "slot": "evening_career",
+    "media_id": "17922309420493761",
+    "domain": "Ransomware Awareness",
+    "content_format": "Common hacking myths vs reality"
   }
 ]

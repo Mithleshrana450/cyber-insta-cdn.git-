@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-30-ransomware-containment-myths-reality",
-    "date": "2026-12-30",
-    "slot": "evening_career",
-    "domain": "Ransomware Awareness",
-    "content_format": "Common hacking myths vs reality",
-    "hook": "Paying ransom or shutting down servers first? Check these 4 ransomware myths.",
-    "paragraphs": [
-      "During a live ransomware incident, panic-driven decisions\u2014like rebooting infected hosts immediately or trusting a ransom payment to make attackers vanish\u2014often erase volatile forensic clues and leave backdoors behind.",
-      "Effective response focuses on disconnecting network access without wiping memory, preserving persistence logs, blocking lateral movement paths like exposed RDP, and restoring cleanly from tested immutable backups.",
-      "Know the difference between comforting myths and incident response reality before an alert hits your team."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#Ransomware",
-      "#IncidentResponse",
-      "#CyberAwareness",
-      "#BlueTeam",
-      "#InfoSec",
-      "#SOC",
-      "#OnlineSafety",
-      "#DataProtection",
-      "#ThreatDefense"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-30/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
