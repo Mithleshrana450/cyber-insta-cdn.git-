@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2026-12-31-papercut-zero-day-cve-2026-160619",
+    "date": "2026-12-31",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "PaperCut NG/MF servers hit by chained zero-days (CVE-2026-160619)\u2014patch now.",
+    "paragraphs": [
+      "PaperCut released emergency security updates in late December 2026 (versions 26.0.8 and 25.0.15) addressing seven flaws after threat actors chained up to four zero-days against internet-exposed print servers.",
+      "The attack chains combine critical bugs including CVE-2026-160619 (Java deserialization remote code execution, CVSS 9.2) and CVE-2026-160620 (Unicode handling privilege escalation, CVSS 9.2) for full system compromise.",
+      "Verify whether any PaperCut NG or MF print server is reachable from the public internet, isolate management ports behind VPN or firewalls, and upgrade immediately to version 26.0.8 or 25.0.15."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#PaperCut",
+      "#CVE2026160619",
+      "#ZeroDay",
+      "#ThreatAlerts",
+      "#BlueTeam",
+      "#InfoSec",
+      "#PatchManagement",
+      "#NetworkSecurity",
+      "#SOC",
+      "#IncidentResponse"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2026-12-31-jwt-authentication-security-checklist",
+    "date": "2026-12-31",
+    "slot": "afternoon_tech",
+    "domain": "Information Security",
+    "content_format": "Beginner-friendly technical explainers",
+    "hook": "Decoding a JWT is easy\u2014verifying it safely is where most web apps slip up.",
+    "paragraphs": [
+      "JSON Web Tokens (JWTs) are Base64URL-encoded, not encrypted by default\u2014meaning anyone holding a token can inspect its header and payload claims unless it is a JWE.",
+      "Common implementation flaws include trusting the unverified header algorithm (`alg: none`), confusing asymmetric public keys with HMAC secrets, skipping `exp` or `aud` validation, and storing session JWTs in `localStorage`.",
+      "Keep your web apps safe by pinning expected algorithms server-side, verifying signatures and claims strictly, rotating strong keys, and storing session tokens in `HttpOnly`, `Secure`, `SameSite` cookies."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#JWTSecurity",
+      "#AppSec",
+      "#WebSecurity",
+      "#OWASP",
+      "#InfoSec",
+      "#SecureCoding",
+      "#BugBounty",
+      "#Authentication",
+      "#DevSecOps",
+      "#EthicalHacking"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2026-12-31-year-end-cyber-hygiene-privacy-reset",
+    "date": "2026-12-31",
+    "slot": "evening_career",
+    "domain": "Data Privacy & Online Safety",
+    "content_format": "Cybersecurity awareness tips",
+    "hook": "Five 10-minute digital hygiene checks to start 2027 with a locked-down footprint.",
+    "paragraphs": [
+      "Over the course of a year, forgotten OAuth app grants, unused cloud accounts, stale MFA recovery codes, and unpatched home routers quietly expand your personal attack surface.",
+      "Spending 15 minutes revoking old third-party app logins, updating critical passwords with unique manager-generated secrets, and removing sensitive data brokers cuts takeover risk dramatically.",
+      "Save this quick year-end checklist and run through each step across your email, banking, and developer accounts before the new year begins."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#OnlineSafety",
+      "#DataPrivacy",
+      "#CyberAwareness",
+      "#InfoSec",
+      "#PasswordSecurity",
+      "#DigitalHygiene",
+      "#PrivacyTips",
+      "#SecurityAwareness",
+      "#MFA"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
