@@ -406,5 +406,13 @@
     "media_id": "18158138713541457",
     "domain": "Information Security",
     "content_format": "Beginner-friendly technical explainers"
+  },
+  {
+    "topic_id": "2026-12-31-year-end-cyber-hygiene-privacy-reset",
+    "date": "2026-12-31",
+    "slot": "evening_career",
+    "media_id": "18226317556349115",
+    "domain": "Data Privacy & Online Safety",
+    "content_format": "Cybersecurity awareness tips"
   }
 ]

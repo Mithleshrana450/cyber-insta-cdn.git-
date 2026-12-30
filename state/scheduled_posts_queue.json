@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2026-12-31-year-end-cyber-hygiene-privacy-reset",
-    "date": "2026-12-31",
-    "slot": "evening_career",
-    "domain": "Data Privacy & Online Safety",
-    "content_format": "Cybersecurity awareness tips",
-    "hook": "Five 10-minute digital hygiene checks to start 2027 with a locked-down footprint.",
-    "paragraphs": [
-      "Over the course of a year, forgotten OAuth app grants, unused cloud accounts, stale MFA recovery codes, and unpatched home routers quietly expand your personal attack surface.",
-      "Spending 15 minutes revoking old third-party app logins, updating critical passwords with unique manager-generated secrets, and removing sensitive data brokers cuts takeover risk dramatically.",
-      "Save this quick year-end checklist and run through each step across your email, banking, and developer accounts before the new year begins."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#OnlineSafety",
-      "#DataPrivacy",
-      "#CyberAwareness",
-      "#InfoSec",
-      "#PasswordSecurity",
-      "#DigitalHygiene",
-      "#PrivacyTips",
-      "#SecurityAwareness",
-      "#MFA"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
