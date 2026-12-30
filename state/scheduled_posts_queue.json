@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2026-12-31-papercut-zero-day-cve-2026-160619",
-    "date": "2026-12-31",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "PaperCut NG/MF servers hit by chained zero-days (CVE-2026-160619)\u2014patch now.",
-    "paragraphs": [
-      "PaperCut released emergency security updates in late December 2026 (versions 26.0.8 and 25.0.15) addressing seven flaws after threat actors chained up to four zero-days against internet-exposed print servers.",
-      "The attack chains combine critical bugs including CVE-2026-160619 (Java deserialization remote code execution, CVSS 9.2) and CVE-2026-160620 (Unicode handling privilege escalation, CVSS 9.2) for full system compromise.",
-      "Verify whether any PaperCut NG or MF print server is reachable from the public internet, isolate management ports behind VPN or firewalls, and upgrade immediately to version 26.0.8 or 25.0.15."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#PaperCut",
-      "#CVE2026160619",
-      "#ZeroDay",
-      "#ThreatAlerts",
-      "#BlueTeam",
-      "#InfoSec",
-      "#PatchManagement",
-      "#NetworkSecurity",
-      "#SOC",
-      "#IncidentResponse"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2026-12-31/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2026-12-31-jwt-authentication-security-checklist",
     "date": "2026-12-31",

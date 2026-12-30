@@ -390,5 +390,13 @@
     "media_id": "17922309420493761",
     "domain": "Ransomware Awareness",
     "content_format": "Common hacking myths vs reality"
+  },
+  {
+    "topic_id": "2026-12-31-papercut-zero-day-cve-2026-160619",
+    "date": "2026-12-31",
+    "slot": "morning_news",
+    "media_id": "17995726025867423",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]
