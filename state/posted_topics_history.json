@@ -414,5 +414,13 @@
     "media_id": "18226317556349115",
     "domain": "Data Privacy & Online Safety",
     "content_format": "Cybersecurity awareness tips"
+  },
+  {
+    "topic_id": "2027-01-01-linux-dfir-first-hour-triage",
+    "date": "2027-01-01",
+    "slot": "afternoon_tech",
+    "media_id": "18116427164268427",
+    "domain": "Digital Forensics",
+    "content_format": "Educational carousel posts"
   }
 ]

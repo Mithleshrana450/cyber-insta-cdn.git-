@@ -34,41 +34,7 @@
     ],
     "status": "queued"
   },
-  "afternoon_tech": {
-    "topic_id": "2027-01-01-linux-dfir-first-hour-triage",
-    "date": "2027-01-01",
-    "slot": "afternoon_tech",
-    "domain": "Digital Forensics",
-    "content_format": "Educational carousel posts",
-    "hook": "First 15 minutes on a suspected Linux breach\u2014run these non-destructive triage commands.",
-    "paragraphs": [
-      "During live Linux incident response, rushing to clean files or restart services destroys volatile evidence in memory, open sockets, and deleted-but-running file descriptors before you know how the attacker got in.",
-      "Using read-only triage commands\u2014checking live sockets with `ss`, inspecting parent-child processes with `ps`, listing unlinked running binaries under `/proc`, and hashing suspicious artifacts\u2014builds a clean timeline first.",
-      "Practice this repeatable triage flow on an isolated lab VM so you preserve evidence integrity every time."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#DigitalForensics",
-      "#DFIR",
-      "#LinuxSecurity",
-      "#IncidentResponse",
-      "#BlueTeam",
-      "#SOC",
-      "#InfoSec",
-      "#ThreatHunting",
-      "#KaliLinux",
-      "#MalwareAnalysis"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2027-01-01-spot-the-malicious-payload-quiz",
     "date": "2027-01-01",
