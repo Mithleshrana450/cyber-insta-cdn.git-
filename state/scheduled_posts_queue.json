@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2027-01-01-ui-tars-mcp-rce-cve-2026-81735",
+    "date": "2027-01-01",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "Why a CVSS 10.0 MCP flaw in ByteDance UI-TARS (CVE-2026-81735) left npm users exposed.",
+    "paragraphs": [
+      "Security researchers flagged active exploitation of CVE-2026-81735, a maximum-severity CVSS 10.0 missing-authentication flaw in the mcp-http-server package used by ByteDance's open-source UI-TARS AI agent.",
+      "When launched in HTTP mode, the MCP server bound to wildcard network interfaces without authentication, exposing shell and filesystem tools to unauthenticated remote attackers\u2014while npm packages lagged behind the GitHub source fix.",
+      "Audit every `@agent-infra` or MCP HTTP dependency in package-lock files, upgrade to verified patched releases, bind local agent servers strictly to 127.0.0.1, and gate remote MCP traffic behind auth and firewalls."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#CVE202681735",
+      "#MCPSecurity",
+      "#AISecurity",
+      "#AppSec",
+      "#SupplyChainSecurity",
+      "#InfoSec",
+      "#BlueTeam",
+      "#DevSecOps",
+      "#VulnerabilityManagement",
+      "#ThreatAlerts"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2027-01-01-linux-dfir-first-hour-triage",
+    "date": "2027-01-01",
+    "slot": "afternoon_tech",
+    "domain": "Digital Forensics",
+    "content_format": "Educational carousel posts",
+    "hook": "First 15 minutes on a suspected Linux breach\u2014run these non-destructive triage commands.",
+    "paragraphs": [
+      "During live Linux incident response, rushing to clean files or restart services destroys volatile evidence in memory, open sockets, and deleted-but-running file descriptors before you know how the attacker got in.",
+      "Using read-only triage commands\u2014checking live sockets with `ss`, inspecting parent-child processes with `ps`, listing unlinked running binaries under `/proc`, and hashing suspicious artifacts\u2014builds a clean timeline first.",
+      "Practice this repeatable triage flow on an isolated lab VM so you preserve evidence integrity every time."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#DigitalForensics",
+      "#DFIR",
+      "#LinuxSecurity",
+      "#IncidentResponse",
+      "#BlueTeam",
+      "#SOC",
+      "#InfoSec",
+      "#ThreatHunting",
+      "#KaliLinux",
+      "#MalwareAnalysis"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2027-01-01-spot-the-malicious-payload-quiz",
+    "date": "2027-01-01",
+    "slot": "evening_career",
+    "domain": "Cyber Threat Intelligence",
+    "content_format": "Cybersecurity quizzes and challenges",
+    "hook": "SOC Triage Challenge: Can you spot what makes these 4 telemetry lines malicious?",
+    "paragraphs": [
+      "Real SOC investigations rarely hand you a neatly labeled alert\u2014analysts have to spot subtle abuse hidden inside normal-looking administrative commands, scheduled tasks, and DNS traffic.",
+      "Swipe through these four realistic telemetry snippets and test whether you can identify the attack signal before reading the breakdown on Slide 4.",
+      "Drop your score out of 4 in the comments and save this challenge for your next blue-team study session."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#SOCAnalyst",
+      "#BlueTeam",
+      "#ThreatHunting",
+      "#CyberQuiz",
+      "#InfoSec",
+      "#IncidentResponse",
+      "#SIEM",
+      "#EthicalHacking",
+      "#MalwareAnalysis"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
