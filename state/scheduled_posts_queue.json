@@ -1,5 +1,106 @@
 {
-  "morning_news": null,
-  "afternoon_tech": null,
-  "evening_career": null
+  "morning_news": {
+    "topic_id": "2027-01-02-bunkerbuster-linux-ipv6-cve-2026-157642",
+    "date": "2027-01-02",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts",
+    "hook": "13-year Linux IPv6 firewall bypass 'BunkerBuster' (CVE-2026-157642) hits hosts.",
+    "paragraphs": [
+      "Security researchers at Ikotas Labs disclosed BunkerBuster (CVE-2026-157642), a roughly 13-year-old Linux kernel vulnerability in the Netfilter IPv6 fragment reassembly path (`nf_ct_frag6_reasm()`).",
+      "When an IPv6 extension header precedes a fragment header under specific connection-tracking conditions, crafted fragmented packets misclassify metadata and slip past host iptables or nftables rules to reach services like SSH.",
+      "While service authentication still applies, internet-exposed IPv6 Linux servers should upgrade immediately to patched kernels (6.6.166, 6.12.123, 6.18.69, or distro security backports) and ensure SSH uses key-only auth."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#LinuxSecurity",
+      "#CVE2026157642",
+      "#BunkerBuster",
+      "#Netfilter",
+      "#IPv6",
+      "#Firewall",
+      "#BlueTeam",
+      "#InfoSec",
+      "#SysAdmin",
+      "#ThreatAlerts"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2027-01-02-python-bandit-secure-coding-sast",
+    "date": "2027-01-02",
+    "slot": "afternoon_tech",
+    "domain": "Python for Cybersecurity",
+    "content_format": "Security tool introductions",
+    "hook": "Four risky Python functions hackers look for first\u2014and how Bandit catches them fast.",
+    "paragraphs": [
+      "Even small automation scripts can introduce critical security bugs when untrusted input reaches `subprocess(..., shell=True)`, `pickle.loads`, `yaml.load`, or `eval`.",
+      "Running `bandit -r .` locally scans your Python codebase in seconds for dangerous calls, hardcoded secrets, and weak temp-file patterns before code ever reaches production.",
+      "Replace risky sinks with safe standard-library alternatives like `shell=False`, `yaml.safe_load`, `json.loads`, and `ast.literal_eval`, then wire Bandit into CI."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#PythonSecurity",
+      "#AppSec",
+      "#DevSecOps",
+      "#SecureCoding",
+      "#Bandit",
+      "#SAST",
+      "#OWASP",
+      "#InfoSec",
+      "#Python",
+      "#BlueTeam"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "evening_career": {
+    "topic_id": "2027-01-02-fileless-lolbins-in-memory-facts",
+    "date": "2027-01-02",
+    "slot": "evening_career",
+    "domain": "Malware Analysis & Research",
+    "content_format": "Interesting cybersecurity facts",
+    "hook": "Why modern cyberattacks often drop zero malware files\u2014using your own OS tools.",
+    "paragraphs": [
+      "Traditional signature antivirus looks for suspicious executables written to disk, which is why modern attackers increasingly rely on fileless techniques and Living-off-the-Land Binaries (LOLBins).",
+      "Instead of shipping custom binaries, intrusions hijack signed built-in utilities\u2014such as PowerShell, certutil, mshta, or curl\u2014to fetch payloads directly into memory and blend in with admin noise.",
+      "Defenders spot LOLBin abuse by watching parent-child process chains, logging full command-line arguments with Sysmon or auditd, and blocking unnecessary built-in interpreters via allowlisting."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#MalwareAnalysis",
+      "#LOLBins",
+      "#ThreatHunting",
+      "#BlueTeam",
+      "#SOC",
+      "#InfoSec",
+      "#DFIR",
+      "#EndpointSecurity",
+      "#CyberFacts"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_5.jpg"
+    ],
+    "status": "queued"
+  }
 }
