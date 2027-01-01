@@ -1,38 +1,5 @@
 {
   "morning_news": null,
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2027-01-01-spot-the-malicious-payload-quiz",
-    "date": "2027-01-01",
-    "slot": "evening_career",
-    "domain": "Cyber Threat Intelligence",
-    "content_format": "Cybersecurity quizzes and challenges",
-    "hook": "SOC Triage Challenge: Can you spot what makes these 4 telemetry lines malicious?",
-    "paragraphs": [
-      "Real SOC investigations rarely hand you a neatly labeled alert\u2014analysts have to spot subtle abuse hidden inside normal-looking administrative commands, scheduled tasks, and DNS traffic.",
-      "Swipe through these four realistic telemetry snippets and test whether you can identify the attack signal before reading the breakdown on Slide 4.",
-      "Drop your score out of 4 in the comments and save this challenge for your next blue-team study session."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#SOCAnalyst",
-      "#BlueTeam",
-      "#ThreatHunting",
-      "#CyberQuiz",
-      "#InfoSec",
-      "#IncidentResponse",
-      "#SIEM",
-      "#EthicalHacking",
-      "#MalwareAnalysis"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
