@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2027-01-01-ui-tars-mcp-rce-cve-2026-81735",
-    "date": "2027-01-01",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "Why a CVSS 10.0 MCP flaw in ByteDance UI-TARS (CVE-2026-81735) left npm users exposed.",
-    "paragraphs": [
-      "Security researchers flagged active exploitation of CVE-2026-81735, a maximum-severity CVSS 10.0 missing-authentication flaw in the mcp-http-server package used by ByteDance's open-source UI-TARS AI agent.",
-      "When launched in HTTP mode, the MCP server bound to wildcard network interfaces without authentication, exposing shell and filesystem tools to unauthenticated remote attackers\u2014while npm packages lagged behind the GitHub source fix.",
-      "Audit every `@agent-infra` or MCP HTTP dependency in package-lock files, upgrade to verified patched releases, bind local agent servers strictly to 127.0.0.1, and gate remote MCP traffic behind auth and firewalls."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#CVE202681735",
-      "#MCPSecurity",
-      "#AISecurity",
-      "#AppSec",
-      "#SupplyChainSecurity",
-      "#InfoSec",
-      "#BlueTeam",
-      "#DevSecOps",
-      "#VulnerabilityManagement",
-      "#ThreatAlerts"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-01/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2027-01-01-spot-the-malicious-payload-quiz",

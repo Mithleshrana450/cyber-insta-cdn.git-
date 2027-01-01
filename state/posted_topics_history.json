@@ -422,5 +422,13 @@
     "media_id": "18116427164268427",
     "domain": "Digital Forensics",
     "content_format": "Educational carousel posts"
+  },
+  {
+    "topic_id": "2027-01-01-ui-tars-mcp-rce-cve-2026-81735",
+    "date": "2027-01-01",
+    "slot": "morning_news",
+    "media_id": "18671402209054607",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]
