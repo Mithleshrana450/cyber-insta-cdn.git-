@@ -446,5 +446,13 @@
     "media_id": "18137363549494202",
     "domain": "Cybersecurity News and Emerging Threats",
     "content_format": "Cybersecurity news and threat alerts"
+  },
+  {
+    "topic_id": "2027-01-03-dns-email-auth-spf-dkim-dmarc",
+    "date": "2027-01-03",
+    "slot": "afternoon_tech",
+    "media_id": "18097499936217961",
+    "domain": "Network Security",
+    "content_format": "Educational carousel posts"
   }
 ]

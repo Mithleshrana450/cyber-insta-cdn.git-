@@ -34,41 +34,7 @@
     ],
     "status": "queued"
   },
-  "afternoon_tech": {
-    "topic_id": "2027-01-03-dns-email-auth-spf-dkim-dmarc",
-    "date": "2027-01-03",
-    "slot": "afternoon_tech",
-    "domain": "Network Security",
-    "content_format": "Educational carousel posts",
-    "hook": "Stop attackers spoofing your domain in phishing campaigns with SPF, DKIM, and DMARC.",
-    "paragraphs": [
-      "Without strict DNS email authentication records, anyone on the internet can forge your company domain in phishing emails that land straight in employee or customer inboxes.",
-      "SPF defines which mail servers are authorized to send for your domain, DKIM attaches a cryptographic signature to verify headers and body integrity, and DMARC enforces strict alignment and `p=reject` policy.",
-      "Use `dig` in your terminal right now to audit your organization's TXT, DKIM selector, and `_dmarc` records before spoofers abuse a `p=none` gap."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#NetworkSecurity",
-      "#EmailSecurity",
-      "#DMARC",
-      "#SPF",
-      "#DKIM",
-      "#PhishingDefense",
-      "#BlueTeam",
-      "#InfoSec",
-      "#SysAdmin",
-      "#DNS"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "afternoon_tech": null,
   "evening_career": {
     "topic_id": "2027-01-03-bug-bounty-first-report-checklist",
     "date": "2027-01-03",
