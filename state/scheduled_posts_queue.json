@@ -1,71 +1,105 @@
 {
-  "morning_news": null,
-  "afternoon_tech": {
-    "topic_id": "2027-01-02-python-bandit-secure-coding-sast",
-    "date": "2027-01-02",
-    "slot": "afternoon_tech",
-    "domain": "Python for Cybersecurity",
-    "content_format": "Security tool introductions",
-    "hook": "Four risky Python functions hackers look for first\u2014and how Bandit catches them fast.",
+  "morning_news": {
+    "topic_id": "2027-01-03-foxit-admin-console-sso-secret-breach",
+    "date": "2027-01-03",
+    "slot": "morning_news",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Real-world attack case studies",
+    "hook": "Foxit Admin Console breach exposes why SaaS vendor patches don't rotate your secrets.",
     "paragraphs": [
-      "Even small automation scripts can introduce critical security bugs when untrusted input reaches `subprocess(..., shell=True)`, `pickle.loads`, `yaml.load`, or `eval`.",
-      "Running `bandit -r .` locally scans your Python codebase in seconds for dangerous calls, hardcoded secrets, and weak temp-file patterns before code ever reaches production.",
-      "Replace risky sinks with safe standard-library alternatives like `shell=False`, `yaml.safe_load`, `json.loads`, and `ast.literal_eval`, then wire Bandit into CI."
+      "Foxit disclosed a coordinated breach around January 1, 2027, where attackers exploited a cross-tenant authorization bug in the Foxit Admin Console to expose sign-on configurations and identity integration secrets.",
+      "Roughly 4,500 to 5,000 organizations risked exposure of Microsoft Entra ID directory-sync secrets, SAML SSO settings, and Okta/Google keys\u2014letting attackers authenticate directly as app-only service principals against Microsoft Graph and bypass MFA.",
+      "Even though Foxit patched the flaw on December 30, patching does not revoke stolen client secrets: defenders must audit Entra app sign-ins, pause directory sync, and delete or rotate every Foxit integration secret."
     ],
     "cta": "",
     "hashtags": [
       "#CyberSecurity",
-      "#PythonSecurity",
-      "#AppSec",
-      "#DevSecOps",
-      "#SecureCoding",
-      "#Bandit",
-      "#SAST",
-      "#OWASP",
+      "#Foxit",
+      "#EntraID",
+      "#CloudSecurity",
+      "#IdentitySecurity",
+      "#ThreatIntelligence",
+      "#IncidentResponse",
       "#InfoSec",
-      "#Python",
-      "#BlueTeam"
+      "#BlueTeam",
+      "#SOC",
+      "#SupplyChainSecurity"
     ],
     "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/afternoon_tech/slide_5.jpg"
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/morning_news/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/morning_news/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/morning_news/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/morning_news/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/morning_news/slide_5.jpg"
+    ],
+    "status": "queued"
+  },
+  "afternoon_tech": {
+    "topic_id": "2027-01-03-dns-email-auth-spf-dkim-dmarc",
+    "date": "2027-01-03",
+    "slot": "afternoon_tech",
+    "domain": "Network Security",
+    "content_format": "Educational carousel posts",
+    "hook": "Stop attackers spoofing your domain in phishing campaigns with SPF, DKIM, and DMARC.",
+    "paragraphs": [
+      "Without strict DNS email authentication records, anyone on the internet can forge your company domain in phishing emails that land straight in employee or customer inboxes.",
+      "SPF defines which mail servers are authorized to send for your domain, DKIM attaches a cryptographic signature to verify headers and body integrity, and DMARC enforces strict alignment and `p=reject` policy.",
+      "Use `dig` in your terminal right now to audit your organization's TXT, DKIM selector, and `_dmarc` records before spoofers abuse a `p=none` gap."
+    ],
+    "cta": "",
+    "hashtags": [
+      "#CyberSecurity",
+      "#NetworkSecurity",
+      "#EmailSecurity",
+      "#DMARC",
+      "#SPF",
+      "#DKIM",
+      "#PhishingDefense",
+      "#BlueTeam",
+      "#InfoSec",
+      "#SysAdmin",
+      "#DNS"
+    ],
+    "slide_urls": [
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/afternoon_tech/slide_5.jpg"
     ],
     "status": "queued"
   },
   "evening_career": {
-    "topic_id": "2027-01-02-fileless-lolbins-in-memory-facts",
-    "date": "2027-01-02",
+    "topic_id": "2027-01-03-bug-bounty-first-report-checklist",
+    "date": "2027-01-03",
     "slot": "evening_career",
-    "domain": "Malware Analysis & Research",
-    "content_format": "Interesting cybersecurity facts",
-    "hook": "Why modern cyberattacks often drop zero malware files\u2014using your own OS tools.",
+    "domain": "Bug Bounty & Vulnerability Research",
+    "content_format": "Career and learning roadmaps",
+    "hook": "Avoid Informative and N/A closures\u2014check these 4 things before filing a bug report.",
     "paragraphs": [
-      "Traditional signature antivirus looks for suspicious executables written to disk, which is why modern attackers increasingly rely on fileless techniques and Living-off-the-Land Binaries (LOLBins).",
-      "Instead of shipping custom binaries, intrusions hijack signed built-in utilities\u2014such as PowerShell, certutil, mshta, or curl\u2014to fetch payloads directly into memory and blend in with admin noise.",
-      "Defenders spot LOLBin abuse by watching parent-child process chains, logging full command-line arguments with Sysmon or auditd, and blocking unnecessary built-in interpreters via allowlisting."
+      "Many aspiring bug bounty hunters spend days testing a target only to receive an Informative or Not Applicable closure because the endpoint was out of scope or lacked proven security impact.",
+      "Before clicking submit on your first report, verify asset scope rules cleanly, check for known exclusions, build a concise proof-of-concept showing real impact, and write clear reproduction steps.",
+      "Quality triage teams reward clarity, minimal test footprints, and crisp remediation notes\u2014turn every careful finding into lasting credibility."
     ],
     "cta": "",
     "hashtags": [
       "#CyberSecurity",
-      "#MalwareAnalysis",
-      "#LOLBins",
-      "#ThreatHunting",
-      "#BlueTeam",
-      "#SOC",
+      "#BugBounty",
+      "#EthicalHacking",
+      "#AppSec",
+      "#WebSecurity",
       "#InfoSec",
-      "#DFIR",
-      "#EndpointSecurity",
-      "#CyberFacts"
+      "#VulnerabilityResearch",
+      "#CyberCareers",
+      "#OWASP",
+      "#PenetrationTesting"
     ],
     "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/evening_career/slide_5.jpg"
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_1.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_2.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_3.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_4.jpg",
+      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_5.jpg"
     ],
     "status": "queued"
   }
