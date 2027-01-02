@@ -438,5 +438,13 @@
     "media_id": "17981553996178459",
     "domain": "Cyber Threat Intelligence",
     "content_format": "Cybersecurity quizzes and challenges"
+  },
+  {
+    "topic_id": "2027-01-02-bunkerbuster-linux-ipv6-cve-2026-157642",
+    "date": "2027-01-02",
+    "slot": "morning_news",
+    "media_id": "18137363549494202",
+    "domain": "Cybersecurity News and Emerging Threats",
+    "content_format": "Cybersecurity news and threat alerts"
   }
 ]

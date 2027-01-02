@@ -1,39 +1,5 @@
 {
-  "morning_news": {
-    "topic_id": "2027-01-02-bunkerbuster-linux-ipv6-cve-2026-157642",
-    "date": "2027-01-02",
-    "slot": "morning_news",
-    "domain": "Cybersecurity News and Emerging Threats",
-    "content_format": "Cybersecurity news and threat alerts",
-    "hook": "13-year Linux IPv6 firewall bypass 'BunkerBuster' (CVE-2026-157642) hits hosts.",
-    "paragraphs": [
-      "Security researchers at Ikotas Labs disclosed BunkerBuster (CVE-2026-157642), a roughly 13-year-old Linux kernel vulnerability in the Netfilter IPv6 fragment reassembly path (`nf_ct_frag6_reasm()`).",
-      "When an IPv6 extension header precedes a fragment header under specific connection-tracking conditions, crafted fragmented packets misclassify metadata and slip past host iptables or nftables rules to reach services like SSH.",
-      "While service authentication still applies, internet-exposed IPv6 Linux servers should upgrade immediately to patched kernels (6.6.166, 6.12.123, 6.18.69, or distro security backports) and ensure SSH uses key-only auth."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#LinuxSecurity",
-      "#CVE2026157642",
-      "#BunkerBuster",
-      "#Netfilter",
-      "#IPv6",
-      "#Firewall",
-      "#BlueTeam",
-      "#InfoSec",
-      "#SysAdmin",
-      "#ThreatAlerts"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-02/morning_news/slide_5.jpg"
-    ],
-    "status": "queued"
-  },
+  "morning_news": null,
   "afternoon_tech": {
     "topic_id": "2027-01-02-python-bandit-secure-coding-sast",
     "date": "2027-01-02",
