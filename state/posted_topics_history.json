@@ -454,5 +454,13 @@
     "media_id": "18097499936217961",
     "domain": "Network Security",
     "content_format": "Educational carousel posts"
+  },
+  {
+    "topic_id": "2027-01-03-bug-bounty-first-report-checklist",
+    "date": "2027-01-03",
+    "slot": "evening_career",
+    "media_id": "17949057276390064",
+    "domain": "Bug Bounty & Vulnerability Research",
+    "content_format": "Career and learning roadmaps"
   }
 ]

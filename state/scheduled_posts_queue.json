@@ -35,38 +35,5 @@
     "status": "queued"
   },
   "afternoon_tech": null,
-  "evening_career": {
-    "topic_id": "2027-01-03-bug-bounty-first-report-checklist",
-    "date": "2027-01-03",
-    "slot": "evening_career",
-    "domain": "Bug Bounty & Vulnerability Research",
-    "content_format": "Career and learning roadmaps",
-    "hook": "Avoid Informative and N/A closures\u2014check these 4 things before filing a bug report.",
-    "paragraphs": [
-      "Many aspiring bug bounty hunters spend days testing a target only to receive an Informative or Not Applicable closure because the endpoint was out of scope or lacked proven security impact.",
-      "Before clicking submit on your first report, verify asset scope rules cleanly, check for known exclusions, build a concise proof-of-concept showing real impact, and write clear reproduction steps.",
-      "Quality triage teams reward clarity, minimal test footprints, and crisp remediation notes\u2014turn every careful finding into lasting credibility."
-    ],
-    "cta": "",
-    "hashtags": [
-      "#CyberSecurity",
-      "#BugBounty",
-      "#EthicalHacking",
-      "#AppSec",
-      "#WebSecurity",
-      "#InfoSec",
-      "#VulnerabilityResearch",
-      "#CyberCareers",
-      "#OWASP",
-      "#PenetrationTesting"
-    ],
-    "slide_urls": [
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_1.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_2.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_3.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_4.jpg",
-      "https://raw.githubusercontent.com/Mithleshrana450/cyber-insta-cdn.git-/main/insta_slides/2027-01-03/evening_career/slide_5.jpg"
-    ],
-    "status": "queued"
-  }
+  "evening_career": null
 }
